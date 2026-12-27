@@ -1,0 +1,25 @@
+{
+  "source": "f_run_slow_01.max.fbx",
+  "rig": "Female_Adult_01.fbx",
+  "name": "run",
+  "frames": 26,
+  "fps": 30,
+  "duration": 0.8333,
+  "restPelvisHeight": 0.9233,
+  "pelvisStart": [
+    -0.0,
+    0.8623,
+    -0.0
+  ],
+  "pelvisEnd": [
+    0.0,
+    0.8623,
+    1.8912
+  ],
+  "pelvisMinHeight": 0.8548,
+  "pelvisMaxHeight": 0.9468,
+  "travel": 1.8912,
+  "lowestFoot": 0.0023,
+  "highestLowFoot": 0.1017,
+  "missingBones": []
+}

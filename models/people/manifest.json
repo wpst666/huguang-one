@@ -1,0 +1,1251 @@
+{
+  "name": "rocketbox-threejs",
+  "version": "0.1.4",
+  "upstream": {
+    "repository": "microsoft/Microsoft-Rocketbox",
+    "commit": "0943055db6ec570bcef9f2c8b41c9e5467c808f9"
+  },
+  "copyright": "Copyright (c) 2020 Microsoft. Microsoft Rocketbox, MIT License",
+  "license": "MIT (see LICENSE-ROCKETBOX.md)",
+  "textureFormat": "webp",
+  "extensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "levels": {
+    "high": {
+      "texture": 2048,
+      "simplify": null,
+      "morphs": [
+        "arkit",
+        "visemes"
+      ],
+      "archive": "rocketbox-threejs-high.zip"
+    },
+    "mid": {
+      "texture": 1024,
+      "simplify": null,
+      "morphs": [
+        "arkit",
+        "visemes"
+      ],
+      "archive": "rocketbox-threejs-mid.zip"
+    },
+    "low": {
+      "texture": 512,
+      "simplify": {
+        "ratio": 0.5,
+        "error": 0.002
+      },
+      "morphs": [
+        "arkit",
+        "visemes"
+      ],
+      "archive": "rocketbox-threejs-low.zip"
+    },
+    "full": {
+      "texture": 1024,
+      "simplify": null,
+      "morphs": "all",
+      "archive": "rocketbox-threejs-full.zip"
+    }
+  },
+  "animations": {
+    "archive": "rocketbox-threejs-animations.zip",
+    "fps": 30,
+    "sourceBytes": 140292112,
+    "clips": [
+      "idle",
+      "idle_breathe",
+      "idle_look_around",
+      "yawn",
+      "walk",
+      "stroll",
+      "walk_start",
+      "walk_stop",
+      "turn_left_90",
+      "turn_right_90",
+      "sit_down_chair",
+      "sit_chair_idle",
+      "stand_up_chair",
+      "sit_down_table",
+      "sit_table_idle",
+      "stand_up_table",
+      "talk",
+      "listen",
+      "wave",
+      "phone_talk",
+      "phone_text",
+      "drink",
+      "newspaper",
+      "knock_door",
+      "work_table"
+    ],
+    "files": [
+      {
+        "file": "rocketbox-anims-female.glb",
+        "skeleton": "female",
+        "rig": "Female_Adult_01",
+        "bytes": 1379596,
+        "gzipBytes": 852293,
+        "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+      },
+      {
+        "file": "rocketbox-anims-male.glb",
+        "skeleton": "male",
+        "rig": "Male_Adult_01",
+        "bytes": 1532740,
+        "gzipBytes": 984416,
+        "sha256": "a561be52345e83d78f624c2ddc633feffb0c569a84cb0c4675c9666564dca887"
+      },
+      {
+        "file": "index.json",
+        "bytes": 34344,
+        "sha256": "e3879eff1a0f92e20d2315a6dfafa0c90d96646e904907816dd987e5b1ae8983"
+      }
+    ]
+  },
+  "avatars": [
+    {
+      "id": "Female_Adult_01",
+      "category": "adults",
+      "gender": "female",
+      "age": "adult",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Female_Adult_01.webp",
+        "bytes": 3034,
+        "sha256": "360e366405c3b3af70de89fe429acf07d03331f648a81ffa950c115ffaa02cbd"
+      },
+      "levels": {
+        "high": {
+          "file": "Female_Adult_01.high.glb",
+          "bytes": 3500948,
+          "gzipBytes": 3233522,
+          "sha256": "980983ffa590566883a3281593a819ab31e053dfa87161b537d28a07ddefaa8c",
+          "triangles": 8732,
+          "vertices": 5563,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Female_Adult_01.mid.glb",
+          "bytes": 1284072,
+          "gzipBytes": 1021499,
+          "sha256": "7babb8654de360c819570a4e0ebf81484e23e81b00811f5ecd22917986fa83e7",
+          "triangles": 8732,
+          "vertices": 5563,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Female_Adult_01.low.glb",
+          "bytes": 577888,
+          "gzipBytes": 376115,
+          "sha256": "59688b3b00268469ddb0c6c4b9986ced70d87eb551f94f1f1ebcbb22d0e09772",
+          "triangles": 5160,
+          "vertices": 3520,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Female_Adult_01.full.glb",
+          "bytes": 1856500,
+          "gzipBytes": 1174676,
+          "sha256": "78cfec9b272147db60524bae1947355ec7f1b321fd340e29f03052823ef109db",
+          "triangles": 8732,
+          "vertices": 5563,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Female_Adult_04",
+      "category": "adults",
+      "gender": "female",
+      "age": "adult",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Female_Adult_04.webp",
+        "bytes": 3022,
+        "sha256": "b18bf95bc40c3490bbdcb590d6cce2ba6aa9487b27e1dc8ace35c5ee2ef4ccab"
+      },
+      "levels": {
+        "high": {
+          "file": "Female_Adult_04.high.glb",
+          "bytes": 2991188,
+          "gzipBytes": 2719165,
+          "sha256": "3dee402c57da1e27747cb76f54065c9e86ad759376a98d48b645ff7a177ffd26",
+          "triangles": 9284,
+          "vertices": 6053,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Female_Adult_04.mid.glb",
+          "bytes": 1319032,
+          "gzipBytes": 1052177,
+          "sha256": "09bab770b3138479cc70554a63b25cc2c4813cc2b589e9eb1008098c0052ef2d",
+          "triangles": 9284,
+          "vertices": 6053,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Female_Adult_04.low.glb",
+          "bytes": 614256,
+          "gzipBytes": 408358,
+          "sha256": "8776cc43cb27e6469baa96905af083943de2fba76fc994d68a7e39dc9921434b",
+          "triangles": 5662,
+          "vertices": 3939,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Female_Adult_04.full.glb",
+          "bytes": 1892924,
+          "gzipBytes": 1204574,
+          "sha256": "333b819685a07f21a27b299e25567bbd5ee6782755ab4f7dbf7782160bf37f33",
+          "triangles": 9284,
+          "vertices": 6053,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Female_Adult_08",
+      "category": "adults",
+      "gender": "female",
+      "age": "adult",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Female_Adult_08.webp",
+        "bytes": 3074,
+        "sha256": "d0f67da930759edf795751929cab3d11be83cfe98a70e34b807b37b7cee19d31"
+      },
+      "levels": {
+        "high": {
+          "file": "Female_Adult_08.high.glb",
+          "bytes": 3488104,
+          "gzipBytes": 3158062,
+          "sha256": "243d5633dd3c34f9f144e239e3a2a0f1906a8a72ec2e4891065f55b09329a3b8",
+          "triangles": 8276,
+          "vertices": 5387,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Female_Adult_08.mid.glb",
+          "bytes": 1357732,
+          "gzipBytes": 1031658,
+          "sha256": "aa224d151f61740dacb5b49c7c47b0eb7934ddb277a79c32b8030cdd99108d0f",
+          "triangles": 8276,
+          "vertices": 5387,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Female_Adult_08.low.glb",
+          "bytes": 609924,
+          "gzipBytes": 371710,
+          "sha256": "8e6d92cbb693e60f4bad6c5591c507a0c8b705e28f9b066839538f4838ee325f",
+          "triangles": 4848,
+          "vertices": 3418,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Female_Adult_08.full.glb",
+          "bytes": 2035120,
+          "gzipBytes": 1195547,
+          "sha256": "1bfd2c2ef4e74239d9e7a423c055c6f91d796e7004903e863e56100cf9ae413d",
+          "triangles": 8276,
+          "vertices": 5387,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Female_Adult_14",
+      "category": "adults",
+      "gender": "female",
+      "age": "adult",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Female_Adult_14.webp",
+        "bytes": 2764,
+        "sha256": "0b332fbd0fd9034c21cb181bb2ee2a0eebbd2e81eb7ffb16a915d99c43a7ad21"
+      },
+      "levels": {
+        "high": {
+          "file": "Female_Adult_14.high.glb",
+          "bytes": 5073140,
+          "gzipBytes": 4806757,
+          "sha256": "79724b3460401109567819f991c0cd10ebd899cef1be487c6105d5cef4d592ab",
+          "triangles": 8724,
+          "vertices": 5725,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Female_Adult_14.mid.glb",
+          "bytes": 1664196,
+          "gzipBytes": 1402932,
+          "sha256": "412d701e1a102009345101f41d6b0fa8f3226c448cf912be991ab692773ba060",
+          "triangles": 8724,
+          "vertices": 5725,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Female_Adult_14.low.glb",
+          "bytes": 626004,
+          "gzipBytes": 420486,
+          "sha256": "e17e85e7606f95fba3789755acf96d57eb040a6d0aca0cb18183d1d616be049b",
+          "triangles": 5251,
+          "vertices": 3741,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Female_Adult_14.full.glb",
+          "bytes": 2232084,
+          "gzipBytes": 1553827,
+          "sha256": "90dcc4da994bb5acfe3b2368763bde7898c15d238d083fa626d690c894a0fe18",
+          "triangles": 8724,
+          "vertices": 5725,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Male_Adult_02",
+      "category": "adults",
+      "gender": "male",
+      "age": "adult",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Male_Adult_02.webp",
+        "bytes": 3496,
+        "sha256": "57120e607eba10feaf2bd4a436cb67f44150efb597d59afb273be9a8dde49d05"
+      },
+      "levels": {
+        "high": {
+          "file": "Male_Adult_02.high.glb",
+          "bytes": 3264116,
+          "gzipBytes": 3046155,
+          "sha256": "2bb5379952ed8cc49f3691456732f6acc03db334ac2e195f74fda7f688eafbda",
+          "triangles": 7312,
+          "vertices": 4576,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Male_Adult_02.mid.glb",
+          "bytes": 1093964,
+          "gzipBytes": 883795,
+          "sha256": "1bca345fc1197b2a1447ef8f277acf7eab015e8454605d7e1cf591e429227112",
+          "triangles": 7312,
+          "vertices": 4576,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Male_Adult_02.low.glb",
+          "bytes": 488212,
+          "gzipBytes": 327515,
+          "sha256": "4c45e4dd9250865455fe6bb549b93c1ec185946ddf3b43344f53158fcb545b8b",
+          "triangles": 4698,
+          "vertices": 3127,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Male_Adult_02.full.glb",
+          "bytes": 1544616,
+          "gzipBytes": 1013896,
+          "sha256": "7b8c3c11eeac3c1e7434fad2289a50cfdf427fdb8654c0fdd20f2cd5ae6f9e66",
+          "triangles": 7312,
+          "vertices": 4576,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Male_Adult_03",
+      "category": "adults",
+      "gender": "male",
+      "age": "adult",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Male_Adult_03.webp",
+        "bytes": 3312,
+        "sha256": "e2be1bbecd511a49822e4861afcf6c62fc6586203c66febe8c1a887553aa6049"
+      },
+      "levels": {
+        "high": {
+          "file": "Male_Adult_03.high.glb",
+          "bytes": 4654748,
+          "gzipBytes": 4396946,
+          "sha256": "2b3707fdb61010a3f11b77b5e307c1b5cc3b9fbc395f2d3f6a9669f0e9dae481",
+          "triangles": 7200,
+          "vertices": 4483,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Male_Adult_03.mid.glb",
+          "bytes": 1487468,
+          "gzipBytes": 1236127,
+          "sha256": "c8520e1cb707ee4d2b42294648aab79a9d612267377bc713aa4413602f41cbf7",
+          "triangles": 7200,
+          "vertices": 4483,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Male_Adult_03.low.glb",
+          "bytes": 579620,
+          "gzipBytes": 372289,
+          "sha256": "b35fbcb3c01da75546c7d43ad8728fed592b593592aacadc02f96d2fd19b5428",
+          "triangles": 4404,
+          "vertices": 2915,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Male_Adult_03.full.glb",
+          "bytes": 2001572,
+          "gzipBytes": 1370209,
+          "sha256": "266270aedaed113fb12cab94474eab284b9e89f3b23399328f9501cc38905e17",
+          "triangles": 7200,
+          "vertices": 4483,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Male_Adult_09",
+      "category": "adults",
+      "gender": "male",
+      "age": "adult",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Male_Adult_09.webp",
+        "bytes": 3802,
+        "sha256": "f18d021379368c003cff29d6fdf2613a13d2f836a832bc240e68824b608dbccd"
+      },
+      "levels": {
+        "high": {
+          "file": "Male_Adult_09.high.glb",
+          "bytes": 3348720,
+          "gzipBytes": 3091035,
+          "sha256": "16a536976dfcbc1cc431ad5c017480020b1660aabdbba5da79b0818ad48a62fd",
+          "triangles": 7426,
+          "vertices": 4576,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Male_Adult_09.mid.glb",
+          "bytes": 1112096,
+          "gzipBytes": 857172,
+          "sha256": "771fc45c454df61dcc72efd3da75f3a08fee8b44f06048849aae23557567ec19",
+          "triangles": 7426,
+          "vertices": 4576,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Male_Adult_09.low.glb",
+          "bytes": 512148,
+          "gzipBytes": 309940,
+          "sha256": "4f11773e75b2741c16e568da8ee60bda59bb74d3e6a52e49a5fafd93a783c81f",
+          "triangles": 4442,
+          "vertices": 2917,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Male_Adult_09.full.glb",
+          "bytes": 1635056,
+          "gzipBytes": 993279,
+          "sha256": "aef6e391b7246c8f337308f059bfcd7b46ee97335cf4c7d2c1713d400e01a1c5",
+          "triangles": 7426,
+          "vertices": 4576,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Female_Child_01",
+      "category": "children",
+      "gender": "female",
+      "age": "child",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Female_Child_01.webp",
+        "bytes": 2564,
+        "sha256": "5c2a937de90b51dbb2099558e88b58061a5293c5202c282dfed733c85e26258f"
+      },
+      "levels": {
+        "high": {
+          "file": "Female_Child_01.high.glb",
+          "bytes": 2064996,
+          "gzipBytes": 1854197,
+          "sha256": "7b73d2bbe451e9a16c8c35a16fc6dff7ab91cfc9745d5a177a1e04f9ba1cec8b",
+          "triangles": 7102,
+          "vertices": 4224,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "mid": {
+          "file": "Female_Child_01.mid.glb",
+          "bytes": 789332,
+          "gzipBytes": 582030,
+          "sha256": "91500b470c5b2b16c919165918a864cf70d1f895217c21adf349549314ed7ee5",
+          "triangles": 7102,
+          "vertices": 4224,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "low": {
+          "file": "Female_Child_01.low.glb",
+          "bytes": 394688,
+          "gzipBytes": 240802,
+          "sha256": "1f2f2a5fddf1e1d0ff71d70145e87eb509527bd316e62d54ff4cc1e9f34d774d",
+          "triangles": 4144,
+          "vertices": 2594,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "full": {
+          "file": "Female_Child_01.full.glb",
+          "bytes": 1243444,
+          "gzipBytes": 715463,
+          "sha256": "7e3e37bcc8c8c8c926ea3546dd83f805d482fccb74649e30f6059720565e52aa",
+          "triangles": 7102,
+          "vertices": 4224,
+          "morphTargets": 175,
+          "textures": 6
+        }
+      }
+    },
+    {
+      "id": "Male_Child_01",
+      "category": "children",
+      "gender": "male",
+      "age": "child",
+      "profession": null,
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Male_Child_01.webp",
+        "bytes": 2986,
+        "sha256": "3ec4d6cd98183ec850d1708c75c0b39f8940b98a93e26601116af2ac6e2990c3"
+      },
+      "levels": {
+        "high": {
+          "file": "Male_Child_01.high.glb",
+          "bytes": 2289112,
+          "gzipBytes": 2075872,
+          "sha256": "7b8f06fb3897f704b956c93846ffdddf1a076b159ca7c335245d00b792eec3d7",
+          "triangles": 6660,
+          "vertices": 3936,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "mid": {
+          "file": "Male_Child_01.mid.glb",
+          "bytes": 804528,
+          "gzipBytes": 596168,
+          "sha256": "e2d2bdf036b2e3016baa70966ab49814f9ab0ae370e4f50a00995eaad67ffb34",
+          "triangles": 6660,
+          "vertices": 3936,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "low": {
+          "file": "Male_Child_01.low.glb",
+          "bytes": 386396,
+          "gzipBytes": 231301,
+          "sha256": "6c341e63d5de56fe395ff172eec7a11553705cfe40891618307855a0c456bb20",
+          "triangles": 3779,
+          "vertices": 2344,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "full": {
+          "file": "Male_Child_01.full.glb",
+          "bytes": 1263516,
+          "gzipBytes": 730980,
+          "sha256": "2956eab7414ac024e55c9bcff2805324852e6efad485d73c7ca99ec16f53d719",
+          "triangles": 6660,
+          "vertices": 3936,
+          "morphTargets": 175,
+          "textures": 6
+        }
+      }
+    },
+    {
+      "id": "Business_Female_01",
+      "category": "professions",
+      "gender": "female",
+      "age": "adult",
+      "profession": "Business",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Business_Female_01.webp",
+        "bytes": 2656,
+        "sha256": "8750b7e8597827c714f58dddc1aafedd6f3783702335f77b7a620b70092aa296"
+      },
+      "levels": {
+        "high": {
+          "file": "Business_Female_01.high.glb",
+          "bytes": 3401112,
+          "gzipBytes": 3128232,
+          "sha256": "9582acae7b44d8a89efa16dd3901b8479742c0539815ccb1172eba841ab454f5",
+          "triangles": 8966,
+          "vertices": 6119,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Business_Female_01.mid.glb",
+          "bytes": 1219204,
+          "gzipBytes": 948608,
+          "sha256": "770547be2d5b7474d9f1627f158f9d585131926e75e29e4d6724c851ef6e519b",
+          "triangles": 8966,
+          "vertices": 6119,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Business_Female_01.low.glb",
+          "bytes": 556556,
+          "gzipBytes": 343560,
+          "sha256": "948c36dfad756b37e277226f021cda5db4b6f11079ad32eaae33c132da1a4b2c",
+          "triangles": 5262,
+          "vertices": 3973,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Business_Female_01.full.glb",
+          "bytes": 1800624,
+          "gzipBytes": 1105178,
+          "sha256": "135b33db5a694356eef3853e3a17001da2fc51ae4766acbf260609f96109c3ac",
+          "triangles": 8966,
+          "vertices": 6119,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Chef_Female_01",
+      "category": "professions",
+      "gender": "female",
+      "age": "adult",
+      "profession": "Chef",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Chef_Female_01.webp",
+        "bytes": 2606,
+        "sha256": "3fc7dd7ba81d585a7ae8691ea39e4805828e190b2c2527bb6d7d50f597cc3ad9"
+      },
+      "levels": {
+        "high": {
+          "file": "Chef_Female_01.high.glb",
+          "bytes": 1747748,
+          "gzipBytes": 1526581,
+          "sha256": "8225b43b1dab74be84c18c524f02bf144963cf3c4f82815ea4f70cb838d571d2",
+          "triangles": 7460,
+          "vertices": 4823,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "mid": {
+          "file": "Chef_Female_01.mid.glb",
+          "bytes": 780584,
+          "gzipBytes": 564066,
+          "sha256": "6373f7cce6be0c2dbc2083762f4abd9d236252475d7cbfbef5628a669dbacd68",
+          "triangles": 7460,
+          "vertices": 4823,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "low": {
+          "file": "Chef_Female_01.low.glb",
+          "bytes": 409708,
+          "gzipBytes": 245711,
+          "sha256": "121f597c1407622afd16939e1fb796116e3d75daeee7f075d9a752fcaa9ed7b5",
+          "triangles": 4104,
+          "vertices": 2956,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "full": {
+          "file": "Chef_Female_01.full.glb",
+          "bytes": 1254360,
+          "gzipBytes": 702926,
+          "sha256": "334a7656f9c0e9c8694098c5a9b65910371ea40f4d64004d4930b7ccadc5ddb5",
+          "triangles": 7460,
+          "vertices": 4823,
+          "morphTargets": 175,
+          "textures": 6
+        }
+      }
+    },
+    {
+      "id": "Delivery_Male_01",
+      "category": "professions",
+      "gender": "male",
+      "age": "adult",
+      "profession": "Delivery",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Delivery_Male_01.webp",
+        "bytes": 3754,
+        "sha256": "122e5c92049ebac04bf08c71842c1aaa83663936381fb23799b7e40ab2bb9615"
+      },
+      "levels": {
+        "high": {
+          "file": "Delivery_Male_01.high.glb",
+          "bytes": 3409756,
+          "gzipBytes": 3195695,
+          "sha256": "924ef95d31ab45a6c732286210199134eb2e80b7473e89f72192341015143718",
+          "triangles": 6800,
+          "vertices": 4158,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "mid": {
+          "file": "Delivery_Male_01.mid.glb",
+          "bytes": 1067072,
+          "gzipBytes": 858004,
+          "sha256": "02305a90cdf5a977746a1cb1b7acc6ba74ae77f050ba105d712902b185d3278c",
+          "triangles": 6800,
+          "vertices": 4158,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "low": {
+          "file": "Delivery_Male_01.low.glb",
+          "bytes": 462252,
+          "gzipBytes": 294137,
+          "sha256": "bc8e178943c71c9f4bb7e70f48e19990e88eae487962a01fe5dc04aab86980d1",
+          "triangles": 4028,
+          "vertices": 2622,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "full": {
+          "file": "Delivery_Male_01.full.glb",
+          "bytes": 1526688,
+          "gzipBytes": 991599,
+          "sha256": "161ef5efecae85648925dea51a739f51b3dbf6ad2fe11af478304c24eee218d5",
+          "triangles": 6800,
+          "vertices": 4158,
+          "morphTargets": 175,
+          "textures": 6
+        }
+      }
+    },
+    {
+      "id": "Gardener_Male_01",
+      "category": "professions",
+      "gender": "male",
+      "age": "adult",
+      "profession": "Gardener",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Gardener_Male_01.webp",
+        "bytes": 3490,
+        "sha256": "0421f899e4fe03d6dfd155d9b7b2c01b87e3399be63f32c6b2b98514611b608a"
+      },
+      "levels": {
+        "high": {
+          "file": "Gardener_Male_01.high.glb",
+          "bytes": 3924768,
+          "gzipBytes": 3710551,
+          "sha256": "921e551faea334fc4a89c9a1df014c2211b4583f37428cc5ea4cb0f5b92e7394",
+          "triangles": 7470,
+          "vertices": 4748,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Gardener_Male_01.mid.glb",
+          "bytes": 1255332,
+          "gzipBytes": 1046015,
+          "sha256": "5aa7c3d989a860ffc8fac7039ec6e156513cf83e7b9a79c4b872334ae6fbcf87",
+          "triangles": 7470,
+          "vertices": 4748,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Gardener_Male_01.low.glb",
+          "bytes": 523612,
+          "gzipBytes": 361586,
+          "sha256": "3b2e52fbc2696e1a7202667a3afc64d9e7078bb78db24c5f5e97f0ec68f14516",
+          "triangles": 4549,
+          "vertices": 3106,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Gardener_Male_01.full.glb",
+          "bytes": 1707928,
+          "gzipBytes": 1178237,
+          "sha256": "baeea87ccfff9480f44d22ab7d3a36f5acf8910eb5376b011972472cc8784b5d",
+          "triangles": 7470,
+          "vertices": 4748,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Medical_Female_02",
+      "category": "professions",
+      "gender": "female",
+      "age": "adult",
+      "profession": "Medical",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Medical_Female_02.webp",
+        "bytes": 2732,
+        "sha256": "3015ffa0c9e2023546fb6e9d08fb533cf148edf4137dfcb3d72ceff507b3ea45"
+      },
+      "levels": {
+        "high": {
+          "file": "Medical_Female_02.high.glb",
+          "bytes": 2043824,
+          "gzipBytes": 1774114,
+          "sha256": "3bdade0660f8e3679097a55955a5280689509f8d52b74a412cd85f996f7c21a7",
+          "triangles": 9264,
+          "vertices": 6062,
+          "morphTargets": 67,
+          "textures": 10
+        },
+        "mid": {
+          "file": "Medical_Female_02.mid.glb",
+          "bytes": 964376,
+          "gzipBytes": 696421,
+          "sha256": "5a7721d6bd7e89fb500f5c7c192ebaede838f926f9f372e3c39aa759431d20c9",
+          "triangles": 9264,
+          "vertices": 6062,
+          "morphTargets": 67,
+          "textures": 10
+        },
+        "low": {
+          "file": "Medical_Female_02.low.glb",
+          "bytes": 506848,
+          "gzipBytes": 299122,
+          "sha256": "2e507afa6ccb9a3dc098aa9a9532fb70ae0e05539a28bc8930e0c8b9169ab633",
+          "triangles": 5754,
+          "vertices": 4052,
+          "morphTargets": 67,
+          "textures": 10
+        },
+        "full": {
+          "file": "Medical_Female_02.full.glb",
+          "bytes": 1537180,
+          "gzipBytes": 849022,
+          "sha256": "9da921c90c5344dbac64e6de21828936983cc2c944e05537057e2e8be872ab43",
+          "triangles": 9264,
+          "vertices": 6062,
+          "morphTargets": 175,
+          "textures": 10
+        }
+      }
+    },
+    {
+      "id": "Medical_Male_01",
+      "category": "professions",
+      "gender": "male",
+      "age": "adult",
+      "profession": "Medical",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Medical_Male_01.webp",
+        "bytes": 3532,
+        "sha256": "183b53a0b7ea47d2b56fbd82b8fa3673c9208ab7238638c8eab5d8b4a66f14df"
+      },
+      "levels": {
+        "high": {
+          "file": "Medical_Male_01.high.glb",
+          "bytes": 2534260,
+          "gzipBytes": 2282249,
+          "sha256": "9366325fd910d8152184e480201e33be18c0d5ec7e333fcd94613a26b58f4141",
+          "triangles": 7581,
+          "vertices": 4852,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Medical_Male_01.mid.glb",
+          "bytes": 1131576,
+          "gzipBytes": 884912,
+          "sha256": "821a1020be80597d34db7e01ff86f84e3db40d23a5f91429381a9efce6db6fec",
+          "triangles": 7581,
+          "vertices": 4852,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Medical_Male_01.low.glb",
+          "bytes": 546568,
+          "gzipBytes": 348085,
+          "sha256": "2394f9722dac2eb3aa15cb73b434a5bdb6c1c4465cd123003bbde4bdf5a9b82a",
+          "triangles": 4606,
+          "vertices": 3155,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Medical_Male_01.full.glb",
+          "bytes": 1651448,
+          "gzipBytes": 1022190,
+          "sha256": "012e341c88e2f6c171a2bca0547684febb4af02015cab1d605b344cdf87b4f62",
+          "triangles": 7581,
+          "vertices": 4852,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Police_Male_01",
+      "category": "professions",
+      "gender": "male",
+      "age": "adult",
+      "profession": "Police",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Police_Male_01.webp",
+        "bytes": 3480,
+        "sha256": "82175a3fdca4a5b018ffd3543e732165a6b8f5a4aba042021afd9b995ee0783a"
+      },
+      "levels": {
+        "high": {
+          "file": "Police_Male_01.high.glb",
+          "bytes": 3263088,
+          "gzipBytes": 3046570,
+          "sha256": "c912f04bcf5c94e7ab5ec0c5bd333910cec5b93f5a74c7fad41890265b366a33",
+          "triangles": 8687,
+          "vertices": 5696,
+          "morphTargets": 67,
+          "textures": 12
+        },
+        "mid": {
+          "file": "Police_Male_01.mid.glb",
+          "bytes": 1267164,
+          "gzipBytes": 1050523,
+          "sha256": "22d0623c7b1082aa266a672a8f291115cf876088a27f763f25f4d2098716abcb",
+          "triangles": 8687,
+          "vertices": 5696,
+          "morphTargets": 67,
+          "textures": 12
+        },
+        "low": {
+          "file": "Police_Male_01.low.glb",
+          "bytes": 533460,
+          "gzipBytes": 358674,
+          "sha256": "f7ca4a1bb097ea385f3662d7e2852b2628c31d955ddd85838309434ab24e7e91",
+          "triangles": 5661,
+          "vertices": 4032,
+          "morphTargets": 67,
+          "textures": 12
+        },
+        "full": {
+          "file": "Police_Male_01.full.glb",
+          "bytes": 1724592,
+          "gzipBytes": 1181741,
+          "sha256": "b59a8684d02eb9f2cd145bd341634d781876dee7a8ab041ccb6311a16b700f78",
+          "triangles": 8687,
+          "vertices": 5696,
+          "morphTargets": 175,
+          "textures": 12
+        }
+      }
+    },
+    {
+      "id": "Security_Female_01",
+      "category": "professions",
+      "gender": "female",
+      "age": "adult",
+      "profession": "Security",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Security_Female_01.webp",
+        "bytes": 2556,
+        "sha256": "fa3d9400a24bde2594c3d6351447b503ed2c7849e6f70bdfe269d0651150b021"
+      },
+      "levels": {
+        "high": {
+          "file": "Security_Female_01.high.glb",
+          "bytes": 2957836,
+          "gzipBytes": 2737149,
+          "sha256": "80133a92519b63cbf45b5fc59edf87294e6976709ec765b7fe2468ee21d2fe23",
+          "triangles": 8973,
+          "vertices": 5930,
+          "morphTargets": 67,
+          "textures": 12
+        },
+        "mid": {
+          "file": "Security_Female_01.mid.glb",
+          "bytes": 1177496,
+          "gzipBytes": 961283,
+          "sha256": "ba8775496d29ddcc86c6e5c6b254255edc7995e8091bfe21335372db5d5e3a72",
+          "triangles": 8973,
+          "vertices": 5930,
+          "morphTargets": 67,
+          "textures": 12
+        },
+        "low": {
+          "file": "Security_Female_01.low.glb",
+          "bytes": 496596,
+          "gzipBytes": 337381,
+          "sha256": "df5b6caa5066e599a0428751adef6335f09bf699797d903ff5010c5a2cef79b3",
+          "triangles": 5287,
+          "vertices": 3804,
+          "morphTargets": 67,
+          "textures": 12
+        },
+        "full": {
+          "file": "Security_Female_01.full.glb",
+          "bytes": 1632456,
+          "gzipBytes": 1091546,
+          "sha256": "ed72105c8dc2e490c475d7809e1a7cb2f965847d648fce9aef83d5eeb6cb7262",
+          "triangles": 8973,
+          "vertices": 5930,
+          "morphTargets": 175,
+          "textures": 12
+        }
+      }
+    },
+    {
+      "id": "Security_Male_01",
+      "category": "professions",
+      "gender": "male",
+      "age": "adult",
+      "profession": "Security",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Security_Male_01.webp",
+        "bytes": 3288,
+        "sha256": "9af665876d5d768c89de8da6e2d260641fb03fb30d49c22cc7c62e6f651e46bd"
+      },
+      "levels": {
+        "high": {
+          "file": "Security_Male_01.high.glb",
+          "bytes": 4006784,
+          "gzipBytes": 3788740,
+          "sha256": "60dca7bf9c50471596207915c014c2c61f9afe5b5ff9886c700e2997161a6f0d",
+          "triangles": 9515,
+          "vertices": 6597,
+          "morphTargets": 67,
+          "textures": 9
+        },
+        "mid": {
+          "file": "Security_Male_01.mid.glb",
+          "bytes": 1176896,
+          "gzipBytes": 959000,
+          "sha256": "43c91f7c9222968b42e4ae5ab1a7d05fbd8155568d9eb46c3bbdd98544580ca5",
+          "triangles": 9515,
+          "vertices": 6597,
+          "morphTargets": 67,
+          "textures": 9
+        },
+        "low": {
+          "file": "Security_Male_01.low.glb",
+          "bytes": 500756,
+          "gzipBytes": 327225,
+          "sha256": "ccd1b8d5f3130786376237b7e991060dc61bb5a635fda64389c389ac2572c7c5",
+          "triangles": 6428,
+          "vertices": 4883,
+          "morphTargets": 67,
+          "textures": 9
+        },
+        "full": {
+          "file": "Security_Male_01.full.glb",
+          "bytes": 1634800,
+          "gzipBytes": 1091062,
+          "sha256": "614ac2abdb963d66a13195f4d01ffb95b3d992dfd5a14e2ece154f3752a577e8",
+          "triangles": 9515,
+          "vertices": 6597,
+          "morphTargets": 175,
+          "textures": 9
+        }
+      }
+    },
+    {
+      "id": "Sports_Female_02",
+      "category": "professions",
+      "gender": "female",
+      "age": "adult",
+      "profession": "Sports",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Sports_Female_02.webp",
+        "bytes": 3048,
+        "sha256": "bb5660ceb2b01836929c855ef961917c76caaa7171cbdf60471d8fdb02a9f8f5"
+      },
+      "levels": {
+        "high": {
+          "file": "Sports_Female_02.high.glb",
+          "bytes": 3300044,
+          "gzipBytes": 3039243,
+          "sha256": "9f703b9368c29f91382f558131dd68999cc3df7296bec497773f4b2d0ba7db7c",
+          "triangles": 8580,
+          "vertices": 5433,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "mid": {
+          "file": "Sports_Female_02.mid.glb",
+          "bytes": 1170504,
+          "gzipBytes": 911486,
+          "sha256": "dba55246995e319e1ad4463ceeebaa39f2f25bf06ef4b8de587edda15a7873ba",
+          "triangles": 8580,
+          "vertices": 5433,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "low": {
+          "file": "Sports_Female_02.low.glb",
+          "bytes": 525544,
+          "gzipBytes": 329298,
+          "sha256": "04adcae2587242482dd5a0ece372b5a2ed898be51660c57e11cb97cae00b7181",
+          "triangles": 4906,
+          "vertices": 3346,
+          "morphTargets": 67,
+          "textures": 7
+        },
+        "full": {
+          "file": "Sports_Female_02.full.glb",
+          "bytes": 1738852,
+          "gzipBytes": 1062866,
+          "sha256": "48e019e76019ce16f5289ec2c0c2633b4dcb4a6b93e72dbcd8f1ac6ecb32af23",
+          "triangles": 8580,
+          "vertices": 5433,
+          "morphTargets": 175,
+          "textures": 7
+        }
+      }
+    },
+    {
+      "id": "Sports_Male_04",
+      "category": "professions",
+      "gender": "male",
+      "age": "adult",
+      "profession": "Sports",
+      "bones": 80,
+      "thumbnail": {
+        "file": "thumbs/Sports_Male_04.webp",
+        "bytes": 4000,
+        "sha256": "31cd58040b6f2250227917e0c721b194bf7fb390698c44125a4e9cf0c8b64257"
+      },
+      "levels": {
+        "high": {
+          "file": "Sports_Male_04.high.glb",
+          "bytes": 2416864,
+          "gzipBytes": 2208662,
+          "sha256": "993c339867cde1f8d32cbd7a830657805fff3bda5195a9b2689eea87926c1302",
+          "triangles": 7520,
+          "vertices": 4477,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "mid": {
+          "file": "Sports_Male_04.mid.glb",
+          "bytes": 878280,
+          "gzipBytes": 674355,
+          "sha256": "0c846a04017e501610f4a2325e95f5e600b068d6c5f08f8206efe911d2ca56e8",
+          "triangles": 7520,
+          "vertices": 4477,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "low": {
+          "file": "Sports_Male_04.low.glb",
+          "bytes": 404056,
+          "gzipBytes": 248868,
+          "sha256": "8b249dd16a30fb9e7a9994ee4f2753157db6e56824ba5d5470fef51172421dca",
+          "triangles": 4344,
+          "vertices": 2743,
+          "morphTargets": 67,
+          "textures": 6
+        },
+        "full": {
+          "file": "Sports_Male_04.full.glb",
+          "bytes": 1317508,
+          "gzipBytes": 800787,
+          "sha256": "dbc51542c56cf18eeb4873964da51d3f9917a6b71df81d8f8d33be22fecfb856",
+          "triangles": 7520,
+          "vertices": 4477,
+          "morphTargets": 175,
+          "textures": 6
+        }
+      }
+    }
+  ],
+  "archives": {
+    "high": {
+      "file": "rocketbox-threejs-high.zip",
+      "bytes": 347374014,
+      "sha256": "669a083b48d06654c2755b861acd3d7c42cf8de7c035535deb6953fb2eff3be6",
+      "entries": 115
+    },
+    "mid": {
+      "file": "rocketbox-threejs-mid.zip",
+      "bytes": 107382884,
+      "sha256": "a0462be23a11a3b1a1a3b4bd8cb526765aad7e5f515140da3f6f8dc2d9f86577",
+      "entries": 115
+    },
+    "low": {
+      "file": "rocketbox-threejs-low.zip",
+      "bytes": 39796484,
+      "sha256": "76fc4a50bf47adaf586c9bd7bfb5fa28e9a2674feddf803042a4fba80da54bb5",
+      "entries": 115
+    },
+    "full": {
+      "file": "rocketbox-threejs-full.zip",
+      "bytes": 123351568,
+      "sha256": "19875ab681170dbaaeebcefae200e337224af6f5e9497d0581d0ddcad5aa8671",
+      "entries": 115
+    },
+    "thumbs": {
+      "file": "rocketbox-threejs-thumbs.zip",
+      "bytes": 438920,
+      "sha256": "04964e5b9fa9a7cac94b53270e03a320c5246952bc89da89b80703362f9d4a0a",
+      "entries": 115
+    },
+    "animations": {
+      "file": "rocketbox-threejs-animations.zip",
+      "bytes": 1834129,
+      "sha256": "7a7393b4a99b693ed82b77b6f24e0bed4c73ed591253f4b87b5b5aaf144e1d63",
+      "entries": 3
+    }
+  },
+  "nodeVersion": "v24.20.0",
+  "zlibVersion": "1.3.2.1-motley-42c2f19"
+}

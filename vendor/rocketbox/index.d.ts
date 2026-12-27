@@ -1,0 +1,6 @@
+export * from './clips.js';
+export { AvatarAnimator, type AvatarAnimatorOptions, type PlayOptions } from './animator.js';
+export { Avatar, avatarFromGltf, avatarUrl, defaultAvatarLoader, loadAvatar, type AvatarLodLevel, type AvatarOptions, type AvatarRef, type HairOptions, type LoadAvatarOptions, type MorphBinding, } from './avatar.js';
+export { avatarLod, type AvatarLodDistances } from './lod.js';
+export { boneKey } from './names.js';
+//# sourceMappingURL=index.d.ts.map

@@ -1,0 +1,1 @@
+16栋独立Blender建筑，48个高/中/低GLB。素材、PBR纹理均由tools/blender-villas.py原创生成；无外购下载建筑资产。保留原户型门窗坐标。详细建模及运行记录见Blender全16栋重建与运行记录.md。

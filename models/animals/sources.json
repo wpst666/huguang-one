@@ -1,0 +1,43 @@
+[
+  {
+    "url": "https://cdn.mint.gg/owned-artifacts/94b465fd1e5fa5772d8604d7a5a68ec93de65a074a64fccee9f8df62068c92cb",
+    "source": "https://mint.gg/free-3d-models/shiba-inu-dog",
+    "license": "CC0-1.0",
+    "id": "shiba-inu-dog"
+  },
+  {
+    "url": "https://cdn.mint.gg/owned-artifacts/3b07f06ba460af719ca45d6c130193b6f233ff546e128d97edc210a32ddabd0e",
+    "source": "https://mint.gg/free-3d-models/british-shorthair-cat",
+    "license": "CC0-1.0",
+    "id": "british-shorthair-cat"
+  },
+  {
+    "url": "https://cdn.mint.gg/owned-artifacts/f009532d518e1c3ce717e8e850d542a493793f90cd02f63b797fc25d20fd6286",
+    "source": "https://mint.gg/free-3d-models/siamese-cat",
+    "license": "CC0-1.0",
+    "id": "siamese-cat"
+  },
+  {
+    "url": "https://cdn.mint.gg/owned-artifacts/6daa67ae2daaee499aa7382aa07ba885f2675a23a7c57d7ba099cbff20492f19",
+    "source": "https://mint.gg/free-3d-models/mallard-duck",
+    "license": "CC0-1.0",
+    "id": "mallard-duck"
+  },
+  {
+    "url": "https://cdn.mint.gg/owned-artifacts/6d0384ae7cf89f01b184964132d3f1c89f86545b1a51cfa57aca1b387c6a7e68",
+    "source": "https://mint.gg/free-3d-models/white-swan",
+    "license": "CC0-1.0",
+    "id": "white-swan"
+  },
+  {
+    "url": "https://cdn.mint.gg/owned-artifacts/a6b0f0847511ee49feaede5682154360888e081a76f2bd0ad28ddcc2ed01ea9e",
+    "source": "https://mint.gg/free-3d-models/black-swan",
+    "license": "CC0-1.0",
+    "id": "black-swan"
+  },
+  {
+    "id": "city-pigeon",
+    "source": "https://mint.gg/free-3d-models/city-pigeon",
+    "license": "CC0-1.0"
+  }
+]

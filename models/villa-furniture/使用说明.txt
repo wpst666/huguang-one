@@ -1,0 +1,1 @@
+本目录19种家具由本工程 tools/model-villa-furniture.py 自动生成，无外部家具下载依赖；随工程提供可修改建模源。每个GLB包含high/low几何版本，材质由场景风格系统统一复用。

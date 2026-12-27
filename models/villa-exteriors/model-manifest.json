@@ -1,0 +1,4786 @@
+[
+  {
+    "id": "A-01",
+    "style": "modern",
+    "name": "现代轻奢·叠院",
+    "lods": [
+      {
+        "level": 0,
+        "file": "A-01.glb",
+        "bytes": 3337072,
+        "sha256": "34857bfe1f9fdc2fe5cea98f0987b274490f010908a4ef16d87af59754105859",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 3756,
+            "vertices": 1960,
+            "components": 41,
+            "bounds": [
+              [
+                -8.012499809265137,
+                -0.20499999821186066,
+                -6.012499809265137
+              ],
+              [
+                8.012499809265137,
+                3.4000000953674316,
+                5.974999904632568
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "glass_839f9c",
+              "metal_97856d",
+              "spandrel_8facae"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 8,
+            "triangles": 12488,
+            "vertices": 6640,
+            "components": 198,
+            "bounds": [
+              [
+                -9.039999961853027,
+                -0.20499999821186066,
+                -7.039999961853027
+              ],
+              [
+                9.039999961853027,
+                3.934999942779541,
+                8.3149995803833
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "spandrel_8facae",
+              "wood_895d39",
+              "glass_839f9c",
+              "metal_97856d",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 11612,
+            "vertices": 6168,
+            "components": 181,
+            "bounds": [
+              [
+                -9.039999961853027,
+                -0.20499999821186066,
+                -7.039999961853027
+              ],
+              [
+                9.039999961853027,
+                3.734999895095825,
+                7.039999961853027
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "glass_839f9c",
+              "metal_97856d",
+              "spandrel_8facae",
+              "trim_e7d8bd",
+              "wood_895d39",
+              "joint_a49580"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          },
+          {
+            "meshes": 7,
+            "triangles": 9728,
+            "vertices": 5136,
+            "components": 136,
+            "bounds": [
+              [
+                -8.87278938293457,
+                -0.20499999821186066,
+                -6.874749183654785
+              ],
+              [
+                8.874748229980469,
+                3.619999885559082,
+                4.25
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "spandrel_8facae",
+              "glass_839f9c",
+              "metal_97856d",
+              "trim_e7d8bd",
+              "wood_895d39",
+              "joint_a49580"
+            ],
+            "key": "3F",
+            "baseY": 7.4
+          }
+        ],
+        "triangles": 37584
+      },
+      {
+        "level": 1,
+        "file": "lod/A-01.medium.glb",
+        "bytes": 1795240,
+        "sha256": "dcc637839f6b7f573ac8e03efb864ca3ca31328d1db09e7f401e833558adbdce",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 1580,
+            "vertices": 872,
+            "components": 41,
+            "bounds": [
+              [
+                -8.012499809265137,
+                -0.20499999821186066,
+                -6.012499809265137
+              ],
+              [
+                8.012499809265137,
+                3.4000000953674316,
+                5.974999904632568
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "glass_839f9c",
+              "metal_97856d",
+              "spandrel_8facae"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 7,
+            "triangles": 4724,
+            "vertices": 2584,
+            "components": 111,
+            "bounds": [
+              [
+                -9.039999961853027,
+                -0.20499999821186066,
+                -7.039999961853027
+              ],
+              [
+                9.039999961853027,
+                3.934999942779541,
+                8.3149995803833
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "spandrel_8facae",
+              "wood_895d39",
+              "glass_839f9c",
+              "metal_97856d",
+              "trim_e7d8bd",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 4436,
+            "vertices": 2424,
+            "components": 103,
+            "bounds": [
+              [
+                -9.039999961853027,
+                -0.20499999821186066,
+                -7.039999961853027
+              ],
+              [
+                9.039999961853027,
+                3.734999895095825,
+                7.039999961853027
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "glass_839f9c",
+              "metal_97856d",
+              "spandrel_8facae",
+              "trim_e7d8bd",
+              "wood_895d39"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          },
+          {
+            "meshes": 6,
+            "triangles": 3808,
+            "vertices": 2080,
+            "components": 88,
+            "bounds": [
+              [
+                -8.874098777770996,
+                -0.20499999821186066,
+                -6.874648571014404
+              ],
+              [
+                8.874648094177246,
+                3.619999885559082,
+                4.25
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "spandrel_8facae",
+              "glass_839f9c",
+              "metal_97856d",
+              "trim_e7d8bd",
+              "wood_895d39"
+            ],
+            "key": "3F",
+            "baseY": 7.4
+          }
+        ],
+        "triangles": 14548
+      },
+      {
+        "level": 2,
+        "file": "lod/A-01.low.glb",
+        "bytes": 980456,
+        "sha256": "21c7c4b9af618e67ca4972a0e38ff4f731eb046c5905539b524f7caad12675b8",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 444,
+            "vertices": 296,
+            "components": 37,
+            "bounds": [
+              [
+                -8.012499809265137,
+                -0.20499999821186066,
+                -6.012499809265137
+              ],
+              [
+                8.012499809265137,
+                3.4000000953674316,
+                5.974999904632568
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "glass_839f9c",
+              "metal_97856d",
+              "spandrel_8facae"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 6,
+            "triangles": 1200,
+            "vertices": 800,
+            "components": 100,
+            "bounds": [
+              [
+                -9.039999961853027,
+                -0.20499999821186066,
+                -7.039999961853027
+              ],
+              [
+                9.039999961853027,
+                3.934999942779541,
+                8.3149995803833
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "spandrel_8facae",
+              "wood_895d39",
+              "metal_97856d",
+              "glass_839f9c",
+              "trim_e7d8bd"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 1152,
+            "vertices": 768,
+            "components": 96,
+            "bounds": [
+              [
+                -9.039999961853027,
+                -0.20499999821186066,
+                -7.039999961853027
+              ],
+              [
+                9.039999961853027,
+                3.734999895095825,
+                7.039999961853027
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "glass_839f9c",
+              "metal_97856d",
+              "spandrel_8facae",
+              "trim_e7d8bd",
+              "wood_895d39"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          },
+          {
+            "meshes": 6,
+            "triangles": 948,
+            "vertices": 632,
+            "components": 79,
+            "bounds": [
+              [
+                -5.275000095367432,
+                -0.20499999821186066,
+                -5.25
+              ],
+              [
+                7.275000095367432,
+                3.619999885559082,
+                4.25
+              ]
+            ],
+            "materials": [
+              "stone_d9ccba",
+              "spandrel_8facae",
+              "glass_839f9c",
+              "metal_97856d",
+              "trim_e7d8bd",
+              "wood_895d39"
+            ],
+            "key": "3F",
+            "baseY": 7.4
+          }
+        ],
+        "triangles": 3744
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "A-01",
+    "floors": 4
+  },
+  {
+    "id": "A-02",
+    "style": "chinese",
+    "name": "新中式·云檐",
+    "lods": [
+      {
+        "level": 0,
+        "file": "A-02.glb",
+        "bytes": 4418088,
+        "sha256": "0beb0be994f1ad6fa567a4f05083d95c356c04baf5c01a3abb448df296b1881b",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 3168,
+            "vertices": 1648,
+            "components": 32,
+            "bounds": [
+              [
+                -7.3125,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                6.412499904632568,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "glass_839f9c",
+              "metal_8f7960"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 9,
+            "triangles": 19156,
+            "vertices": 10140,
+            "components": 265,
+            "bounds": [
+              [
+                -9.010000228881836,
+                -0.20499999821186066,
+                -6.889999866485596
+              ],
+              [
+                9.010000228881836,
+                3.9000000953674316,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "wood_825538",
+              "glass_839f9c",
+              "metal_8f7960",
+              "joint_a49580",
+              "trim_e7d8bd",
+              "roof_62675f",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 8,
+            "triangles": 27352,
+            "vertices": 22396,
+            "components": 1584,
+            "bounds": [
+              [
+                -9.225000381469727,
+                -0.20499999821186066,
+                -7.105000019073486
+              ],
+              [
+                9.225000381469727,
+                4.867874622344971,
+                7.105000019073486
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "glass_839f9c",
+              "metal_8f7960",
+              "trim_e7d8bd",
+              "wood_825538",
+              "joint_a49580",
+              "roof_62675f"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          }
+        ],
+        "triangles": 49676
+      },
+      {
+        "level": 1,
+        "file": "lod/A-02.medium.glb",
+        "bytes": 2455844,
+        "sha256": "84acf4bfe37ff9ef15b278485a510e2ab1c2ea97245ccfcf2fa684577ea8b6a5",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 1312,
+            "vertices": 720,
+            "components": 32,
+            "bounds": [
+              [
+                -7.3125,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                6.412499904632568,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "glass_839f9c",
+              "metal_8f7960"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 8,
+            "triangles": 7456,
+            "vertices": 4092,
+            "components": 174,
+            "bounds": [
+              [
+                -9.010000228881836,
+                -0.20499999821186066,
+                -6.889999866485596
+              ],
+              [
+                9.010000228881836,
+                3.9000000953674316,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "wood_825538",
+              "glass_839f9c",
+              "metal_8f7960",
+              "trim_e7d8bd",
+              "roof_62675f",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 11664,
+            "vertices": 9996,
+            "components": 794,
+            "bounds": [
+              [
+                -9.225000381469727,
+                -0.20499999821186066,
+                -7.105000019073486
+              ],
+              [
+                9.225000381469727,
+                4.867874622344971,
+                7.105000019073486
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "glass_839f9c",
+              "metal_8f7960",
+              "trim_e7d8bd",
+              "wood_825538",
+              "roof_62675f"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          }
+        ],
+        "triangles": 20432
+      },
+      {
+        "level": 2,
+        "file": "lod/A-02.low.glb",
+        "bytes": 1134816,
+        "sha256": "ca81cd4640143cf6a8204e43113a7f54b1feaae2b986d8aaaf9dc2f9f1541ff9",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 348,
+            "vertices": 232,
+            "components": 29,
+            "bounds": [
+              [
+                -7.3125,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                6.412499904632568,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "glass_839f9c",
+              "metal_8f7960"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 7,
+            "triangles": 1276,
+            "vertices": 844,
+            "components": 103,
+            "bounds": [
+              [
+                -9.010000228881836,
+                -0.20499999821186066,
+                -6.889999866485596
+              ],
+              [
+                9.010000228881836,
+                3.799999952316284,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "wood_825538",
+              "metal_8f7960",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_62675f"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 1060,
+            "vertices": 700,
+            "components": 85,
+            "bounds": [
+              [
+                -9.225000381469727,
+                -0.20499999821186066,
+                -7.105000019073486
+              ],
+              [
+                9.225000381469727,
+                4.715000152587891,
+                7.105000019073486
+              ]
+            ],
+            "materials": [
+              "stone_e9dfca",
+              "plaster_e9dfca",
+              "glass_839f9c",
+              "metal_8f7960",
+              "trim_e7d8bd",
+              "wood_825538",
+              "roof_62675f"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          }
+        ],
+        "triangles": 2684
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "A-02",
+    "floors": 3
+  },
+  {
+    "id": "A-03",
+    "style": "french",
+    "name": "法式·香榭石邸",
+    "lods": [
+      {
+        "level": 0,
+        "file": "A-03.glb",
+        "bytes": 7774868,
+        "sha256": "78764d419c69d9ff2a52fcf5b8efd8dba7e32c9933254b6d605ae8160c263872",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 3168,
+            "vertices": 1648,
+            "components": 32,
+            "bounds": [
+              [
+                -6.412499904632568,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                7.3125,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 7,
+            "triangles": 36240,
+            "vertices": 18850,
+            "components": 365,
+            "bounds": [
+              [
+                -9.012499809265137,
+                -0.20499999821186066,
+                -6.892499923706055
+              ],
+              [
+                9.012499809265137,
+                3.9000000953674316,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "wood_9c7754",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 32348,
+            "vertices": 16832,
+            "components": 329,
+            "bounds": [
+              [
+                -9.012499809265137,
+                -0.20499999821186066,
+                -6.892499923706055
+              ],
+              [
+                9.012499809265137,
+                3.700000047683716,
+                6.864999771118164
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd",
+              "joint_a49580"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          },
+          {
+            "meshes": 7,
+            "triangles": 26916,
+            "vertices": 13976,
+            "components": 259,
+            "bounds": [
+              [
+                -8.84455680847168,
+                -0.20499999821186066,
+                -6.724558353424072
+              ],
+              [
+                8.84455680847168,
+                5.414999961853027,
+                5.244999885559082
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "roof_737b86",
+              "wood_9c7754"
+            ],
+            "key": "3F",
+            "baseY": 7.4
+          }
+        ],
+        "triangles": 98672
+      },
+      {
+        "level": 1,
+        "file": "lod/A-03.medium.glb",
+        "bytes": 3785928,
+        "sha256": "9969158cd6cd1473f84466068f9dd2df8ea0275da6a6c78b0ed7e6dd89739efa",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 1312,
+            "vertices": 720,
+            "components": 32,
+            "bounds": [
+              [
+                -6.412499904632568,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                7.3125,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 6,
+            "triangles": 13916,
+            "vertices": 7514,
+            "components": 278,
+            "bounds": [
+              [
+                -9.012499809265137,
+                -0.20499999821186066,
+                -6.892499923706055
+              ],
+              [
+                9.012499809265137,
+                3.9000000953674316,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "wood_9c7754",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 4,
+            "triangles": 12484,
+            "vertices": 6744,
+            "components": 251,
+            "bounds": [
+              [
+                -9.012499809265137,
+                -0.20499999821186066,
+                -6.892499923706055
+              ],
+              [
+                9.012499809265137,
+                3.700000047683716,
+                6.864999771118164
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          },
+          {
+            "meshes": 6,
+            "triangles": 10692,
+            "vertices": 5792,
+            "components": 223,
+            "bounds": [
+              [
+                -8.844902038574219,
+                -0.20499999821186066,
+                -6.724902153015137
+              ],
+              [
+                8.844902038574219,
+                5.414999961853027,
+                5.244999885559082
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd",
+              "roof_737b86",
+              "wood_9c7754"
+            ],
+            "key": "3F",
+            "baseY": 7.4
+          }
+        ],
+        "triangles": 38404
+      },
+      {
+        "level": 2,
+        "file": "lod/A-03.low.glb",
+        "bytes": 1402900,
+        "sha256": "516d289a01629f24f59216e92d6718df9a326590b51b6045917f33306158735b",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 348,
+            "vertices": 232,
+            "components": 29,
+            "bounds": [
+              [
+                -6.412499904632568,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                7.3125,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 5,
+            "triangles": 2508,
+            "vertices": 1526,
+            "components": 136,
+            "bounds": [
+              [
+                -9.012499809265137,
+                -0.20499999821186066,
+                -6.892499923706055
+              ],
+              [
+                9.012499809265137,
+                3.799999952316284,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "wood_9c7754",
+              "metal_b29a74",
+              "glass_839f9c",
+              "trim_e7d8bd"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 4,
+            "triangles": 2172,
+            "vertices": 1328,
+            "components": 121,
+            "bounds": [
+              [
+                -9.012499809265137,
+                -0.20499999821186066,
+                -6.892499923706055
+              ],
+              [
+                9.012499809265137,
+                3.6549999713897705,
+                6.864999771118164
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          },
+          {
+            "meshes": 6,
+            "triangles": 1924,
+            "vertices": 1192,
+            "components": 115,
+            "bounds": [
+              [
+                -6.974999904632568,
+                -0.20499999821186066,
+                -5.244999885559082
+              ],
+              [
+                6.974999904632568,
+                5.414999961853027,
+                5.244999885559082
+              ]
+            ],
+            "materials": [
+              "stone_ebd8b9",
+              "glass_839f9c",
+              "metal_b29a74",
+              "trim_e7d8bd",
+              "roof_737b86",
+              "wood_9c7754"
+            ],
+            "key": "3F",
+            "baseY": 7.4
+          }
+        ],
+        "triangles": 6952
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "A-03",
+    "floors": 4
+  },
+  {
+    "id": "A-04",
+    "style": "oriental",
+    "name": "现代东方·浮檐",
+    "lods": [
+      {
+        "level": 0,
+        "file": "A-04.glb",
+        "bytes": 3827044,
+        "sha256": "52e2f9f4c4ecdfbd60362603173ea095e2c469be06cbe99812750663e670fe8f",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 3168,
+            "vertices": 1648,
+            "components": 32,
+            "bounds": [
+              [
+                -7.3125,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                6.412499904632568,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "glass_839f9c",
+              "metal_9d8160"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 7,
+            "triangles": 14276,
+            "vertices": 7560,
+            "components": 211,
+            "bounds": [
+              [
+                -9.050000190734863,
+                -0.20499999821186066,
+                -6.929999828338623
+              ],
+              [
+                9.050000190734863,
+                3.9000000953674316,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "wood_856042",
+              "glass_839f9c",
+              "metal_9d8160",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 23844,
+            "vertices": 20632,
+            "components": 1559,
+            "bounds": [
+              [
+                -9.305000305175781,
+                -0.20499999821186066,
+                -7.184999942779541
+              ],
+              [
+                9.305000305175781,
+                4.144999980926514,
+                7.184999942779541
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "glass_839f9c",
+              "metal_9d8160",
+              "trim_e7d8bd",
+              "wood_856042",
+              "joint_a49580",
+              "roof_74766a"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          }
+        ],
+        "triangles": 41288
+      },
+      {
+        "level": 1,
+        "file": "lod/A-04.medium.glb",
+        "bytes": 2189380,
+        "sha256": "fc8f8de72673eabedaab94e813dc82dfdbf43d66898a64fdbe98a53b78c888c0",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 1312,
+            "vertices": 720,
+            "components": 32,
+            "bounds": [
+              [
+                -7.3125,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                6.412499904632568,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "glass_839f9c",
+              "metal_9d8160"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 6,
+            "triangles": 5424,
+            "vertices": 2960,
+            "components": 124,
+            "bounds": [
+              [
+                -9.050000190734863,
+                -0.20499999821186066,
+                -6.929999828338623
+              ],
+              [
+                9.050000190734863,
+                3.9000000953674316,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "wood_856042",
+              "glass_839f9c",
+              "metal_9d8160",
+              "trim_e7d8bd",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 10204,
+            "vertices": 9208,
+            "components": 761,
+            "bounds": [
+              [
+                -9.305000305175781,
+                -0.20499999821186066,
+                -7.184999942779541
+              ],
+              [
+                9.305000305175781,
+                4.144999980926514,
+                7.184999942779541
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "glass_839f9c",
+              "metal_9d8160",
+              "trim_e7d8bd",
+              "wood_856042",
+              "roof_74766a"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          }
+        ],
+        "triangles": 16940
+      },
+      {
+        "level": 2,
+        "file": "lod/A-04.low.glb",
+        "bytes": 1103840,
+        "sha256": "3ca3fb4ace1346ccd03656873e44b7669cac4c0f1880e0b7ea5511b4bd36c814",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 348,
+            "vertices": 232,
+            "components": 29,
+            "bounds": [
+              [
+                -7.3125,
+                -0.20499999821186066,
+                -6.612500190734863
+              ],
+              [
+                6.412499904632568,
+                3.4000000953674316,
+                4.375
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "glass_839f9c",
+              "metal_9d8160"
+            ],
+            "key": "B1",
+            "baseY": -3.4
+          },
+          {
+            "meshes": 5,
+            "triangles": 972,
+            "vertices": 648,
+            "components": 81,
+            "bounds": [
+              [
+                -9.050000190734863,
+                -0.20499999821186066,
+                -6.929999828338623
+              ],
+              [
+                9.050000190734863,
+                3.799999952316284,
+                8.164999961853027
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "wood_856042",
+              "metal_9d8160",
+              "glass_839f9c",
+              "trim_e7d8bd"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 952,
+            "vertices": 628,
+            "components": 76,
+            "bounds": [
+              [
+                -9.305000305175781,
+                -0.20499999821186066,
+                -7.184999942779541
+              ],
+              [
+                9.305000305175781,
+                4.144999980926514,
+                7.184999942779541
+              ]
+            ],
+            "materials": [
+              "stone_cebb9c",
+              "glass_839f9c",
+              "metal_9d8160",
+              "trim_e7d8bd",
+              "roof_74766a",
+              "wood_856042"
+            ],
+            "key": "2F",
+            "baseY": 3.8
+          }
+        ],
+        "triangles": 2272
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "A-04",
+    "floors": 3
+  },
+  {
+    "id": "B-01",
+    "style": "mediterranean",
+    "name": "地中海·暖陶拱院",
+    "lods": [
+      {
+        "level": 0,
+        "file": "B-01.glb",
+        "bytes": 7351792,
+        "sha256": "647ad5fa8586e612f1d64228eb0774f821cf3a27c03421d4cfbc77b70fa15e2b",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 6336,
+            "vertices": 3296,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "glass_839f9c",
+              "metal_ac956f"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 7,
+            "triangles": 43968,
+            "vertices": 22852,
+            "components": 434,
+            "bounds": [
+              [
+                -7.5,
+                -0.20499999821186066,
+                -5.829999923706055
+              ],
+              [
+                7.5,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "wood_5f8c91",
+              "glass_839f9c",
+              "metal_ac956f",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 42296,
+            "vertices": 27380,
+            "components": 1260,
+            "bounds": [
+              [
+                -7.605000019073486,
+                -0.20499999821186066,
+                -5.934999942779541
+              ],
+              [
+                7.605000019073486,
+                4.744999885559082,
+                5.934999942779541
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "glass_839f9c",
+              "metal_ac956f",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "wood_5f8c91",
+              "roof_bd7148"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 92600
+      },
+      {
+        "level": 1,
+        "file": "lod/B-01.medium.glb",
+        "bytes": 3591520,
+        "sha256": "9f3c4ead4c6e0f3323f5605070fe7ec93b867b66df0927dddbf530886cb5a5a7",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 2624,
+            "vertices": 1440,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "glass_839f9c",
+              "metal_ac956f"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 6,
+            "triangles": 16892,
+            "vertices": 9104,
+            "components": 329,
+            "bounds": [
+              [
+                -7.5,
+                -0.20499999821186066,
+                -5.829999923706055
+              ],
+              [
+                7.5,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "wood_5f8c91",
+              "glass_839f9c",
+              "metal_ac956f",
+              "trim_e7d8bd",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 17020,
+            "vertices": 11636,
+            "components": 703,
+            "bounds": [
+              [
+                -7.605000019073486,
+                -0.20499999821186066,
+                -5.934999942779541
+              ],
+              [
+                7.605000019073486,
+                4.744999885559082,
+                5.934999942779541
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "glass_839f9c",
+              "metal_ac956f",
+              "trim_e7d8bd",
+              "wood_5f8c91",
+              "roof_bd7148"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 36536
+      },
+      {
+        "level": 2,
+        "file": "lod/B-01.low.glb",
+        "bytes": 1414576,
+        "sha256": "fd8fe6f5335420b3faee420bba2ff5b581c4c07ddf74a46756ed723cdd411576",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 720,
+            "vertices": 480,
+            "components": 60,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "glass_839f9c",
+              "metal_ac956f"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 5,
+            "triangles": 3812,
+            "vertices": 2308,
+            "components": 201,
+            "bounds": [
+              [
+                -7.5,
+                -0.20499999821186066,
+                -5.829999923706055
+              ],
+              [
+                7.5,
+                3.5,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "wood_5f8c91",
+              "metal_ac956f",
+              "glass_839f9c",
+              "trim_e7d8bd"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 2692,
+            "vertices": 1652,
+            "components": 153,
+            "bounds": [
+              [
+                -7.605000019073486,
+                -0.20499999821186066,
+                -5.934999942779541
+              ],
+              [
+                7.605000019073486,
+                4.744999885559082,
+                5.934999942779541
+              ]
+            ],
+            "materials": [
+              "stone_f0d6ad",
+              "glass_839f9c",
+              "metal_ac956f",
+              "trim_e7d8bd",
+              "wood_5f8c91",
+              "roof_bd7148"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 7224
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "B-01",
+    "floors": 3
+  },
+  {
+    "id": "B-02",
+    "style": "english",
+    "name": "英式·红砖双山",
+    "lods": [
+      {
+        "level": 0,
+        "file": "B-02.glb",
+        "bytes": 9261668,
+        "sha256": "0e88c9bedaf9873d448003fd68c6a765935573f669b7993eb8bc0ac4dcad0043",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 6120,
+            "vertices": 3184,
+            "components": 62,
+            "bounds": [
+              [
+                -6.512499809265137,
+                -0.20499999821186066,
+                -4.962500095367432
+              ],
+              [
+                6.512499809265137,
+                3.0,
+                4.925000190734863
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 36948,
+            "vertices": 19172,
+            "components": 349,
+            "bounds": [
+              [
+                -7.630000114440918,
+                -0.20499999821186066,
+                -6.130000114440918
+              ],
+              [
+                7.630000114440918,
+                3.5999999046325684,
+                7.414999961853027
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "wood_826344",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd",
+              "roof_69757b",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 28268,
+            "vertices": 14664,
+            "components": 265,
+            "bounds": [
+              [
+                -7.474628925323486,
+                -0.20499999821186066,
+                -5.974629878997803
+              ],
+              [
+                7.474629878997803,
+                3.299999952316284,
+                5.565000057220459
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 39948,
+            "vertices": 28032,
+            "components": 1533,
+            "bounds": [
+              [
+                -7.630000114440918,
+                -0.20499999821186066,
+                -6.130000114440918
+              ],
+              [
+                7.630000114440918,
+                5.781000137329102,
+                6.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd",
+              "roof_69757b",
+              "wood_826344"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 111284
+      },
+      {
+        "level": 1,
+        "file": "lod/B-02.medium.glb",
+        "bytes": 4940304,
+        "sha256": "2ce7109ce2d74f909168b19ee60dc323223e1c5ee6fbc4509d204dfbe22c3be8",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 2536,
+            "vertices": 1392,
+            "components": 62,
+            "bounds": [
+              [
+                -6.512499809265137,
+                -0.20499999821186066,
+                -4.962500095367432
+              ],
+              [
+                6.512499809265137,
+                3.0,
+                4.925000190734863
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 15068,
+            "vertices": 8228,
+            "components": 347,
+            "bounds": [
+              [
+                -7.630000114440918,
+                -0.20499999821186066,
+                -6.130000114440918
+              ],
+              [
+                7.630000114440918,
+                3.5999999046325684,
+                7.414999961853027
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "wood_826344",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd",
+              "roof_69757b",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 11596,
+            "vertices": 6328,
+            "components": 265,
+            "bounds": [
+              [
+                -7.474880695343018,
+                -0.20499999821186066,
+                -5.974880695343018
+              ],
+              [
+                7.474880695343018,
+                3.299999952316284,
+                5.565000057220459
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 16940,
+            "vertices": 12496,
+            "components": 861,
+            "bounds": [
+              [
+                -7.630000114440918,
+                -0.20499999821186066,
+                -6.130000114440918
+              ],
+              [
+                7.630000114440918,
+                5.781000137329102,
+                6.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd",
+              "roof_69757b",
+              "wood_826344"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 46140
+      },
+      {
+        "level": 2,
+        "file": "lod/B-02.low.glb",
+        "bytes": 2003672,
+        "sha256": "969649555ffcf29f33c549a9e2ac1fdd109265ecdde28631bc170dfb527e30ce",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 696,
+            "vertices": 464,
+            "components": 58,
+            "bounds": [
+              [
+                -6.512499809265137,
+                -0.20499999821186066,
+                -4.962500095367432
+              ],
+              [
+                6.512499809265137,
+                3.0,
+                4.925000190734863
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 7,
+            "triangles": 2668,
+            "vertices": 1780,
+            "components": 223,
+            "bounds": [
+              [
+                -7.630000114440918,
+                -0.20499999821186066,
+                -6.130000114440918
+              ],
+              [
+                7.630000114440918,
+                3.555000066757202,
+                7.414999961853027
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "wood_826344",
+              "metal_95816a",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_69757b"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 1908,
+            "vertices": 1272,
+            "components": 159,
+            "bounds": [
+              [
+                -6.980000019073486,
+                -0.20499999821186066,
+                -5.579999923706055
+              ],
+              [
+                6.980000019073486,
+                3.200000047683716,
+                5.565000057220459
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 2164,
+            "vertices": 1440,
+            "components": 179,
+            "bounds": [
+              [
+                -7.630000114440918,
+                -0.20499999821186066,
+                -6.130000114440918
+              ],
+              [
+                7.630000114440918,
+                5.781000137329102,
+                6.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_a25e42",
+              "brick_a25e42",
+              "glass_839f9c",
+              "metal_95816a",
+              "trim_e7d8bd",
+              "roof_69757b",
+              "wood_826344"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 7436
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "B-02",
+    "floors": 4
+  },
+  {
+    "id": "B-03",
+    "style": "japanese",
+    "name": "日式·和风深檐",
+    "lods": [
+      {
+        "level": 0,
+        "file": "B-03.glb",
+        "bytes": 5379644,
+        "sha256": "7085089c1a949d809251e0f317fb827196b3fbc008abf340af3187b5e233fd54",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 6336,
+            "vertices": 3296,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "glass_839f9c",
+              "metal_8c8b77"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 9,
+            "triangles": 27408,
+            "vertices": 14504,
+            "components": 368,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "wood_82694d",
+              "glass_839f9c",
+              "metal_8c8b77",
+              "joint_a49580",
+              "trim_e7d8bd",
+              "roof_65746f",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 8,
+            "triangles": 29656,
+            "vertices": 21472,
+            "components": 1278,
+            "bounds": [
+              [
+                -7.815000057220459,
+                -0.20499999821186066,
+                -6.144999980926514
+              ],
+              [
+                7.815000057220459,
+                4.545000076293945,
+                6.144999980926514
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "glass_839f9c",
+              "metal_8c8b77",
+              "trim_e7d8bd",
+              "wood_82694d",
+              "joint_a49580",
+              "roof_65746f"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 63400
+      },
+      {
+        "level": 1,
+        "file": "lod/B-03.medium.glb",
+        "bytes": 2869860,
+        "sha256": "ba2034962c92563d2bcc36046fd67340cb14fd30a50d68d8ba1c6f405fca627e",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 2624,
+            "vertices": 1440,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "glass_839f9c",
+              "metal_8c8b77"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 10756,
+            "vertices": 5920,
+            "components": 255,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "wood_82694d",
+              "glass_839f9c",
+              "metal_8c8b77",
+              "trim_e7d8bd",
+              "roof_65746f",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 12420,
+            "vertices": 9484,
+            "components": 677,
+            "bounds": [
+              [
+                -7.815000057220459,
+                -0.20499999821186066,
+                -6.144999980926514
+              ],
+              [
+                7.815000057220459,
+                4.545000076293945,
+                6.144999980926514
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "glass_839f9c",
+              "metal_8c8b77",
+              "trim_e7d8bd",
+              "wood_82694d",
+              "roof_65746f"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 25800
+      },
+      {
+        "level": 2,
+        "file": "lod/B-03.low.glb",
+        "bytes": 1229460,
+        "sha256": "98aff0052d24a105788047ada3f1399cc44d446eebceafbad302e2c8cef55482",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 720,
+            "vertices": 480,
+            "components": 60,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "glass_839f9c",
+              "metal_8c8b77"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 7,
+            "triangles": 1940,
+            "vertices": 1280,
+            "components": 155,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                3.5,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "wood_82694d",
+              "metal_8c8b77",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_65746f"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 1396,
+            "vertices": 924,
+            "components": 113,
+            "bounds": [
+              [
+                -7.815000057220459,
+                -0.20499999821186066,
+                -6.144999980926514
+              ],
+              [
+                7.815000057220459,
+                4.545000076293945,
+                6.144999980926514
+              ]
+            ],
+            "materials": [
+              "stone_e1d7bf",
+              "plaster_e1d7bf",
+              "glass_839f9c",
+              "metal_8c8b77",
+              "trim_e7d8bd",
+              "wood_82694d",
+              "roof_65746f"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 4056
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "B-03",
+    "floors": 3
+  },
+  {
+    "id": "B-04",
+    "style": "american",
+    "name": "美式·滨湖庄园",
+    "lods": [
+      {
+        "level": 0,
+        "file": "B-04.glb",
+        "bytes": 5154720,
+        "sha256": "cf95a65159b0d4fbb9fa196f1c004f0cff8ba1873ba9e441b0069539686a1649",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 6336,
+            "vertices": 3296,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 15888,
+            "vertices": 8252,
+            "components": 154,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "wood_9d815b",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd",
+              "roof_718176",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 11096,
+            "vertices": 5760,
+            "components": 106,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.299999952316284,
+                5.815000057220459
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 24144,
+            "vertices": 20872,
+            "components": 1552,
+            "bounds": [
+              [
+                -7.59499979019165,
+                -0.20499999821186066,
+                -5.914999961853027
+              ],
+              [
+                7.59499979019165,
+                5.09499979019165,
+                5.914999961853027
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd",
+              "roof_718176",
+              "wood_9d815b"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 57464
+      },
+      {
+        "level": 1,
+        "file": "lod/B-04.medium.glb",
+        "bytes": 2920912,
+        "sha256": "c3dd8ac655b85760ee31c5af1d880bfe3678631509af1a3a4d11ea75a4bd5d9e",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 2624,
+            "vertices": 1440,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 6488,
+            "vertices": 3548,
+            "components": 152,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "wood_9d815b",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd",
+              "roof_718176",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 4600,
+            "vertices": 2512,
+            "components": 106,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.299999952316284,
+                5.815000057220459
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 10608,
+            "vertices": 9496,
+            "components": 784,
+            "bounds": [
+              [
+                -7.59499979019165,
+                -0.20499999821186066,
+                -5.914999961853027
+              ],
+              [
+                7.59499979019165,
+                5.09499979019165,
+                5.914999961853027
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd",
+              "roof_718176",
+              "wood_9d815b"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 24320
+      },
+      {
+        "level": 2,
+        "file": "lod/B-04.low.glb",
+        "bytes": 1489276,
+        "sha256": "a0209305ccae494c3f745becaf13f8bc05054b53678f3860282887c7e5295012",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 720,
+            "vertices": 480,
+            "components": 60,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 7,
+            "triangles": 1624,
+            "vertices": 1084,
+            "components": 136,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.5,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "wood_9d815b",
+              "metal_8b927f",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_718176"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 1176,
+            "vertices": 784,
+            "components": 98,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.200000047683716,
+                5.815000057220459
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 1488,
+            "vertices": 984,
+            "components": 120,
+            "bounds": [
+              [
+                -7.59499979019165,
+                -0.20499999821186066,
+                -5.914999961853027
+              ],
+              [
+                7.59499979019165,
+                5.09499979019165,
+                5.914999961853027
+              ]
+            ],
+            "materials": [
+              "stone_d4d9c9",
+              "siding_d4d9c9",
+              "glass_839f9c",
+              "metal_8b927f",
+              "trim_e7d8bd",
+              "roof_718176",
+              "wood_9d815b"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 5008
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "B-04",
+    "floors": 4
+  },
+  {
+    "id": "B-05",
+    "style": "japanese",
+    "name": "日式·木隐双院",
+    "lods": [
+      {
+        "level": 0,
+        "file": "B-05.glb",
+        "bytes": 5157904,
+        "sha256": "40f6c4bdf322721adb416ebc550c06d4c3bfb0312076760dd1b8237e3c72d66f",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 6336,
+            "vertices": 3296,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "wood_a2784a",
+              "glass_839f9c",
+              "metal_9c927b"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 9,
+            "triangles": 27408,
+            "vertices": 14504,
+            "components": 368,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "plaster_e4d7bc",
+              "wood_a2784a",
+              "glass_839f9c",
+              "metal_9c927b",
+              "joint_a49580",
+              "trim_e7d8bd",
+              "roof_687368",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 8,
+            "triangles": 26488,
+            "vertices": 17152,
+            "components": 826,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                4.945000171661377,
+                5.840000152587891
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "plaster_e4d7bc",
+              "glass_839f9c",
+              "metal_9c927b",
+              "trim_e7d8bd",
+              "wood_a2784a",
+              "joint_a49580",
+              "roof_687368"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 60232
+      },
+      {
+        "level": 1,
+        "file": "lod/B-05.medium.glb",
+        "bytes": 2764504,
+        "sha256": "ceb669af55feee6bbadabcaf3909df8a7beeb11a8fca8648335c085f1f6f1af6",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 2624,
+            "vertices": 1440,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "wood_a2784a",
+              "glass_839f9c",
+              "metal_9c927b"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 10756,
+            "vertices": 5920,
+            "components": 255,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "plaster_e4d7bc",
+              "wood_a2784a",
+              "glass_839f9c",
+              "metal_9c927b",
+              "trim_e7d8bd",
+              "roof_687368",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 10900,
+            "vertices": 7416,
+            "components": 463,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                4.945000171661377,
+                5.840000152587891
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "plaster_e4d7bc",
+              "glass_839f9c",
+              "metal_9c927b",
+              "trim_e7d8bd",
+              "wood_a2784a",
+              "roof_687368"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 24280
+      },
+      {
+        "level": 2,
+        "file": "lod/B-05.low.glb",
+        "bytes": 1237324,
+        "sha256": "4eaa9b053712af7abb291635bdc6087c46cb0ade0aca21996147c292b0671964",
+        "floors": [
+          {
+            "meshes": 4,
+            "triangles": 720,
+            "vertices": 480,
+            "components": 60,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "wood_a2784a",
+              "glass_839f9c",
+              "metal_9c927b"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 7,
+            "triangles": 1940,
+            "vertices": 1280,
+            "components": 155,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                3.5,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "plaster_e4d7bc",
+              "wood_a2784a",
+              "metal_9c927b",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_687368"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 1508,
+            "vertices": 992,
+            "components": 119,
+            "bounds": [
+              [
+                -7.510000228881836,
+                -0.20499999821186066,
+                -5.840000152587891
+              ],
+              [
+                7.510000228881836,
+                4.945000171661377,
+                5.840000152587891
+              ]
+            ],
+            "materials": [
+              "stone_e4d7bc",
+              "plaster_e4d7bc",
+              "glass_839f9c",
+              "metal_9c927b",
+              "trim_e7d8bd",
+              "wood_a2784a",
+              "roof_687368"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          }
+        ],
+        "triangles": 4168
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "B-05",
+    "floors": 3
+  },
+  {
+    "id": "B-06",
+    "style": "american",
+    "name": "美式·乡野廊邸",
+    "lods": [
+      {
+        "level": 0,
+        "file": "B-06.glb",
+        "bytes": 4912516,
+        "sha256": "776818d77dfc3c8f08dd0ae59243f151a3197d1ccfe53bb02b6122e516f181d8",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 6336,
+            "vertices": 3296,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 15888,
+            "vertices": 8252,
+            "components": 154,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "wood_94774f",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd",
+              "roof_6e777c",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 11096,
+            "vertices": 5760,
+            "components": 106,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.299999952316284,
+                5.815000057220459
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 20696,
+            "vertices": 17076,
+            "components": 1200,
+            "bounds": [
+              [
+                -7.644999980926514,
+                -0.20499999821186066,
+                -5.974999904632568
+              ],
+              [
+                7.644999980926514,
+                4.914999961853027,
+                5.974999904632568
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd",
+              "roof_6e777c",
+              "wood_94774f"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 54016
+      },
+      {
+        "level": 1,
+        "file": "lod/B-06.medium.glb",
+        "bytes": 2805328,
+        "sha256": "f2c122b1d32279887e01af804a7b3d771e7db9b3ed2f2ed61b147b01d72e179d",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 2624,
+            "vertices": 1440,
+            "components": 64,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 8,
+            "triangles": 6488,
+            "vertices": 3548,
+            "components": 152,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.5999999046325684,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "wood_94774f",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd",
+              "roof_6e777c",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 4600,
+            "vertices": 2512,
+            "components": 106,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.299999952316284,
+                5.815000057220459
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 9048,
+            "vertices": 7772,
+            "components": 620,
+            "bounds": [
+              [
+                -7.644999980926514,
+                -0.20499999821186066,
+                -5.974999904632568
+              ],
+              [
+                7.644999980926514,
+                4.914999961853027,
+                5.974999904632568
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd",
+              "roof_6e777c",
+              "wood_94774f"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 22760
+      },
+      {
+        "level": 2,
+        "file": "lod/B-06.low.glb",
+        "bytes": 1474488,
+        "sha256": "12b885bbc7f1c53b4f6aec9afd1551432786ac0b5179fc542c9d1c28f8f5eb90",
+        "floors": [
+          {
+            "meshes": 3,
+            "triangles": 720,
+            "vertices": 480,
+            "components": 60,
+            "bounds": [
+              [
+                -6.925000190734863,
+                -0.20499999821186066,
+                -6.212500095367432
+              ],
+              [
+                6.925000190734863,
+                3.055000066757202,
+                2.612499952316284
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c"
+            ],
+            "key": "B1",
+            "baseY": -3
+          },
+          {
+            "meshes": 7,
+            "triangles": 1624,
+            "vertices": 1084,
+            "components": 136,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.5,
+                7.114999771118164
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "wood_94774f",
+              "metal_9a947c",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_6e777c"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 1176,
+            "vertices": 784,
+            "components": 98,
+            "bounds": [
+              [
+                -7.485000133514404,
+                -0.20499999821186066,
+                -5.815000057220459
+              ],
+              [
+                7.485000133514404,
+                3.200000047683716,
+                5.815000057220459
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.5
+          },
+          {
+            "meshes": 7,
+            "triangles": 1352,
+            "vertices": 896,
+            "components": 110,
+            "bounds": [
+              [
+                -7.644999980926514,
+                -0.20499999821186066,
+                -5.974999904632568
+              ],
+              [
+                7.644999980926514,
+                4.914999961853027,
+                5.974999904632568
+              ]
+            ],
+            "materials": [
+              "stone_b3c7ca",
+              "siding_b3c7ca",
+              "glass_839f9c",
+              "metal_9a947c",
+              "trim_e7d8bd",
+              "roof_6e777c",
+              "wood_94774f"
+            ],
+            "key": "3F",
+            "baseY": 6.7
+          }
+        ],
+        "triangles": 4872
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "B-06",
+    "floors": 4
+  },
+  {
+    "id": "C-01",
+    "style": "garden",
+    "name": "中式园林·月栖",
+    "lods": [
+      {
+        "level": 0,
+        "file": "C-01.glb",
+        "bytes": 5012008,
+        "sha256": "02a7e08c60cd385c3e479aaa5b7ad78fd6c81f324686c10abcdb683f62078c5e",
+        "floors": [
+          {
+            "meshes": 9,
+            "triangles": 30000,
+            "vertices": 15848,
+            "components": 392,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e8e1cc",
+              "plaster_e8e1cc",
+              "wood_8f6448",
+              "glass_839f9c",
+              "metal_978565",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "roof_646b61",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 8,
+            "triangles": 28208,
+            "vertices": 17392,
+            "components": 740,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                4.617874622344971,
+                5.389999866485596
+              ]
+            ],
+            "materials": [
+              "stone_e8e1cc",
+              "plaster_e8e1cc",
+              "glass_839f9c",
+              "metal_978565",
+              "trim_e7d8bd",
+              "wood_8f6448",
+              "joint_a49580",
+              "roof_646b61"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 58208
+      },
+      {
+        "level": 1,
+        "file": "lod/C-01.medium.glb",
+        "bytes": 2696016,
+        "sha256": "1481848b24f51a4510ac8394e106a1909ff9e082ed138a164503b0740c765f61",
+        "floors": [
+          {
+            "meshes": 8,
+            "triangles": 11812,
+            "vertices": 6496,
+            "components": 279,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e8e1cc",
+              "plaster_e8e1cc",
+              "wood_8f6448",
+              "glass_839f9c",
+              "metal_978565",
+              "trim_e7d8bd",
+              "roof_646b61",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 11564,
+            "vertices": 7488,
+            "components": 437,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                4.617874622344971,
+                5.389999866485596
+              ]
+            ],
+            "materials": [
+              "stone_e8e1cc",
+              "plaster_e8e1cc",
+              "glass_839f9c",
+              "metal_978565",
+              "trim_e7d8bd",
+              "wood_8f6448",
+              "roof_646b61"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 23376
+      },
+      {
+        "level": 2,
+        "file": "lod/C-01.low.glb",
+        "bytes": 1224232,
+        "sha256": "1ec05b7802f4025430136c8baf53809555f7551660efe48c41636eb3dd604195",
+        "floors": [
+          {
+            "meshes": 7,
+            "triangles": 2228,
+            "vertices": 1472,
+            "components": 179,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                3.299999952316284,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e8e1cc",
+              "plaster_e8e1cc",
+              "wood_8f6448",
+              "metal_978565",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_646b61"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 1796,
+            "vertices": 1184,
+            "components": 143,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                4.445000171661377,
+                5.389999866485596
+              ]
+            ],
+            "materials": [
+              "stone_e8e1cc",
+              "plaster_e8e1cc",
+              "glass_839f9c",
+              "metal_978565",
+              "trim_e7d8bd",
+              "wood_8f6448",
+              "roof_646b61"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 4024
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "C-01",
+    "floors": 2
+  },
+  {
+    "id": "C-02",
+    "style": "modern",
+    "name": "现代轻奢·叠光",
+    "lods": [
+      {
+        "level": 0,
+        "file": "C-02.glb",
+        "bytes": 3716472,
+        "sha256": "4453094189b9e0869e5ca5fdded26fd974a1862943d314f3e5a215a8622a5f08",
+        "floors": [
+          {
+            "meshes": 8,
+            "triangles": 16784,
+            "vertices": 8912,
+            "components": 260,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.434999942779541,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "wood_997247",
+              "glass_839f9c",
+              "metal_b39a70",
+              "spandrel_8facae",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 12860,
+            "vertices": 6792,
+            "components": 181,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.134999990463257,
+                5.440000057220459
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "glass_839f9c",
+              "metal_b39a70",
+              "spandrel_8facae",
+              "trim_e7d8bd",
+              "joint_a49580"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 6,
+            "triangles": 14048,
+            "vertices": 7408,
+            "components": 192,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.5,
+                5.440000057220459
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "glass_839f9c",
+              "metal_b39a70",
+              "trim_e7d8bd",
+              "spandrel_8facae",
+              "joint_a49580"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 43692
+      },
+      {
+        "level": 1,
+        "file": "lod/C-02.medium.glb",
+        "bytes": 1968680,
+        "sha256": "27136dd2cdacc8374e2516c41e3ce25c7d9d079ecbf55cdc333c6018aa6c7eb9",
+        "floors": [
+          {
+            "meshes": 7,
+            "triangles": 6404,
+            "vertices": 3512,
+            "components": 155,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.434999942779541,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "wood_997247",
+              "glass_839f9c",
+              "metal_b39a70",
+              "spandrel_8facae",
+              "trim_e7d8bd",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 5080,
+            "vertices": 2784,
+            "components": 122,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.134999990463257,
+                5.440000057220459
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "glass_839f9c",
+              "metal_b39a70",
+              "spandrel_8facae",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 5,
+            "triangles": 5564,
+            "vertices": 3048,
+            "components": 133,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.5,
+                5.440000057220459
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "glass_839f9c",
+              "metal_b39a70",
+              "trim_e7d8bd",
+              "spandrel_8facae"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 17048
+      },
+      {
+        "level": 2,
+        "file": "lod/C-02.low.glb",
+        "bytes": 1027868,
+        "sha256": "f2e99c3eda5b81ef2d39473310d4ff5b81369d03d3da4cd5b7f6526761c4a588",
+        "floors": [
+          {
+            "meshes": 6,
+            "triangles": 1668,
+            "vertices": 1112,
+            "components": 139,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.434999942779541,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "wood_997247",
+              "metal_b39a70",
+              "glass_839f9c",
+              "spandrel_8facae",
+              "trim_e7d8bd"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 1368,
+            "vertices": 912,
+            "components": 114,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.134999990463257,
+                5.440000057220459
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "glass_839f9c",
+              "metal_b39a70",
+              "spandrel_8facae",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 5,
+            "triangles": 1500,
+            "vertices": 1000,
+            "components": 125,
+            "bounds": [
+              [
+                -6.610000133514404,
+                -0.20499999821186066,
+                -5.440000057220459
+              ],
+              [
+                6.610000133514404,
+                3.5,
+                5.440000057220459
+              ]
+            ],
+            "materials": [
+              "stone_cdb99e",
+              "glass_839f9c",
+              "metal_b39a70",
+              "trim_e7d8bd",
+              "spandrel_8facae"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 4536
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "C-02",
+    "floors": 3
+  },
+  {
+    "id": "C-03",
+    "style": "chinese",
+    "name": "新中式·竹影",
+    "lods": [
+      {
+        "level": 0,
+        "file": "C-03.glb",
+        "bytes": 5034184,
+        "sha256": "24ebb3589236cb97e13183625c038965a3bd2eff456e3796df31f4f1440d419e",
+        "floors": [
+          {
+            "meshes": 9,
+            "triangles": 27408,
+            "vertices": 14504,
+            "components": 368,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_ddd0b5",
+              "plaster_ddd0b5",
+              "wood_8c6241",
+              "glass_839f9c",
+              "metal_9d8c6d",
+              "joint_a49580",
+              "trim_e7d8bd",
+              "roof_6b746b",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 8,
+            "triangles": 31160,
+            "vertices": 21864,
+            "components": 1238,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                4.699999809265137,
+                5.389999866485596
+              ]
+            ],
+            "materials": [
+              "stone_ddd0b5",
+              "plaster_ddd0b5",
+              "glass_839f9c",
+              "metal_9d8c6d",
+              "trim_e7d8bd",
+              "wood_8c6241",
+              "joint_a49580",
+              "roof_6b746b"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 58568
+      },
+      {
+        "level": 1,
+        "file": "lod/C-03.medium.glb",
+        "bytes": 2708960,
+        "sha256": "0409a64c4af1a915316f8e07ac0193231940f2e42580cc5d1642e2dc736f7d62",
+        "floors": [
+          {
+            "meshes": 8,
+            "triangles": 10756,
+            "vertices": 5920,
+            "components": 255,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_ddd0b5",
+              "plaster_ddd0b5",
+              "wood_8c6241",
+              "glass_839f9c",
+              "metal_9d8c6d",
+              "trim_e7d8bd",
+              "roof_6b746b",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 12980,
+            "vertices": 9464,
+            "components": 647,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                4.699999809265137,
+                5.389999866485596
+              ]
+            ],
+            "materials": [
+              "stone_ddd0b5",
+              "plaster_ddd0b5",
+              "glass_839f9c",
+              "metal_9d8c6d",
+              "trim_e7d8bd",
+              "wood_8c6241",
+              "roof_6b746b"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 23736
+      },
+      {
+        "level": 2,
+        "file": "lod/C-03.low.glb",
+        "bytes": 1212436,
+        "sha256": "34029aae8f48b342bb8703daf437bed8ee0feb2dfbe6b786aeba2974076a99e1",
+        "floors": [
+          {
+            "meshes": 7,
+            "triangles": 1940,
+            "vertices": 1280,
+            "components": 155,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                3.299999952316284,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_ddd0b5",
+              "plaster_ddd0b5",
+              "wood_8c6241",
+              "metal_9d8c6d",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_6b746b"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 1924,
+            "vertices": 1248,
+            "components": 143,
+            "bounds": [
+              [
+                -6.559999942779541,
+                -0.20499999821186066,
+                -5.389999866485596
+              ],
+              [
+                6.559999942779541,
+                4.699999809265137,
+                5.389999866485596
+              ]
+            ],
+            "materials": [
+              "stone_ddd0b5",
+              "plaster_ddd0b5",
+              "glass_839f9c",
+              "metal_9d8c6d",
+              "trim_e7d8bd",
+              "wood_8c6241",
+              "roof_6b746b"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 3864
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "C-03",
+    "floors": 2
+  },
+  {
+    "id": "C-04",
+    "style": "french",
+    "name": "法式·枫丹雅院",
+    "lods": [
+      {
+        "level": 0,
+        "file": "C-04.glb",
+        "bytes": 9330964,
+        "sha256": "62b47a8da2935f4a2baec61c8c63ee26ca914992f78dec9ae0c0b3907a433cd5",
+        "floors": [
+          {
+            "meshes": 7,
+            "triangles": 43492,
+            "vertices": 22616,
+            "components": 435,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "wood_9c7855",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 38288,
+            "vertices": 19868,
+            "components": 362,
+            "bounds": [
+              [
+                -6.5625,
+                -0.20499999821186066,
+                -5.392499923706055
+              ],
+              [
+                6.5625,
+                3.0999999046325684,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd",
+              "joint_a49580"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 7,
+            "triangles": 40672,
+            "vertices": 21116,
+            "components": 390,
+            "bounds": [
+              [
+                -6.5625,
+                -0.20499999821186066,
+                -5.392499923706055
+              ],
+              [
+                6.5625,
+                5.182499885559082,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "roof_79858b",
+              "wood_9c7855"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 122452
+      },
+      {
+        "level": 1,
+        "file": "lod/C-04.medium.glb",
+        "bytes": 4426304,
+        "sha256": "acb0ac2555d4eff22fabe0bff7651a56cb0c812d073bd82b63acdc264cf4db4e",
+        "floors": [
+          {
+            "meshes": 6,
+            "triangles": 16624,
+            "vertices": 8972,
+            "components": 330,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "wood_9c7855",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 4,
+            "triangles": 14948,
+            "vertices": 8080,
+            "components": 303,
+            "bounds": [
+              [
+                -6.5625,
+                -0.20499999821186066,
+                -5.392499923706055
+              ],
+              [
+                6.5625,
+                3.0999999046325684,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 6,
+            "triangles": 16020,
+            "vertices": 8672,
+            "components": 331,
+            "bounds": [
+              [
+                -6.5625,
+                -0.20499999821186066,
+                -5.392499923706055
+              ],
+              [
+                6.5625,
+                5.182499885559082,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd",
+              "roof_79858b",
+              "wood_9c7855"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 47592
+      },
+      {
+        "level": 2,
+        "file": "lod/C-04.low.glb",
+        "bytes": 1543188,
+        "sha256": "a34b6d48be3c460eb213ad60b1e608720c95db5141434018306f948caacce86e",
+        "floors": [
+          {
+            "meshes": 5,
+            "triangles": 3540,
+            "vertices": 2168,
+            "components": 199,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                3.299999952316284,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "wood_9c7855",
+              "metal_b09a77",
+              "glass_839f9c",
+              "trim_e7d8bd"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 4,
+            "triangles": 2664,
+            "vertices": 1636,
+            "components": 152,
+            "bounds": [
+              [
+                -6.5625,
+                -0.20499999821186066,
+                -5.392499923706055
+              ],
+              [
+                6.5625,
+                3.0,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 6,
+            "triangles": 3064,
+            "vertices": 1892,
+            "components": 180,
+            "bounds": [
+              [
+                -6.5625,
+                -0.20499999821186066,
+                -5.392499923706055
+              ],
+              [
+                6.5625,
+                5.182499885559082,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_e4ceac",
+              "glass_839f9c",
+              "metal_b09a77",
+              "trim_e7d8bd",
+              "roof_79858b",
+              "wood_9c7855"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 9268
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "C-04",
+    "floors": 3
+  },
+  {
+    "id": "C-05",
+    "style": "mediterranean",
+    "name": "地中海·蔚蓝陶居",
+    "lods": [
+      {
+        "level": 0,
+        "file": "C-05.glb",
+        "bytes": 9254732,
+        "sha256": "61d3e673031881d6674b76afaf108672724ee366fd39f97bcb35a8774767878a",
+        "floors": [
+          {
+            "meshes": 7,
+            "triangles": 43968,
+            "vertices": 22852,
+            "components": 434,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                3.4000000953674316,
+                6.914999961853027
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "wood_56878c",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 6,
+            "triangles": 34400,
+            "vertices": 17852,
+            "components": 326,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                3.0999999046325684,
+                5.614999771118164
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "wood_56878c"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 7,
+            "triangles": 43664,
+            "vertices": 28748,
+            "components": 1378,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                4.84499979019165,
+                5.614999771118164
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "joint_a49580",
+              "wood_56878c",
+              "roof_c57c50"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 122032
+      },
+      {
+        "level": 1,
+        "file": "lod/C-05.medium.glb",
+        "bytes": 4403184,
+        "sha256": "72e2bf4cb2ba9466c9d842ba3fdc3666165783856ac8a3de5f9ec5643f94cba0",
+        "floors": [
+          {
+            "meshes": 6,
+            "triangles": 16892,
+            "vertices": 9104,
+            "components": 329,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                3.4000000953674316,
+                6.914999961853027
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "wood_56878c",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 13364,
+            "vertices": 7216,
+            "components": 267,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                3.0999999046325684,
+                5.614999771118164
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "wood_56878c"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 6,
+            "triangles": 17540,
+            "vertices": 12136,
+            "components": 747,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                4.84499979019165,
+                5.614999771118164
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "wood_56878c",
+              "roof_c57c50"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 47796
+      },
+      {
+        "level": 2,
+        "file": "lod/C-05.low.glb",
+        "bytes": 1525564,
+        "sha256": "0dd31da4d04d53f019ddc3ed5e61325da533149b09bc49483113142923d60623",
+        "floors": [
+          {
+            "meshes": 5,
+            "triangles": 3812,
+            "vertices": 2308,
+            "components": 201,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                3.299999952316284,
+                6.914999961853027
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "wood_56878c",
+              "metal_aea080",
+              "glass_839f9c",
+              "trim_e7d8bd"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 5,
+            "triangles": 2604,
+            "vertices": 1596,
+            "components": 147,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                3.0,
+                5.614999771118164
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "wood_56878c"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          },
+          {
+            "meshes": 6,
+            "triangles": 2780,
+            "vertices": 1708,
+            "components": 159,
+            "bounds": [
+              [
+                -6.630000114440918,
+                -0.20499999821186066,
+                -5.630000114440918
+              ],
+              [
+                6.630000114440918,
+                4.84499979019165,
+                5.614999771118164
+              ]
+            ],
+            "materials": [
+              "stone_eddcba",
+              "glass_839f9c",
+              "metal_aea080",
+              "trim_e7d8bd",
+              "wood_56878c",
+              "roof_c57c50"
+            ],
+            "key": "3F",
+            "baseY": 6.3
+          }
+        ],
+        "triangles": 9196
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "C-05",
+    "floors": 3
+  },
+  {
+    "id": "C-06",
+    "style": "english",
+    "name": "英式·石楠联院",
+    "lods": [
+      {
+        "level": 0,
+        "file": "C-06.glb",
+        "bytes": 6566140,
+        "sha256": "806dc84e2d0c80306cf81f7988a63602656ec45e989a8e0e046fb03fd55bd239",
+        "floors": [
+          {
+            "meshes": 7,
+            "triangles": 35868,
+            "vertices": 18612,
+            "components": 339,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_b47a56",
+              "wood_8b7553",
+              "glass_839f9c",
+              "metal_948b76",
+              "trim_e7d8bd",
+              "roof_748077",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 36932,
+            "vertices": 24736,
+            "components": 1231,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                5.195000171661377,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_b47a56",
+              "brick_b47a56",
+              "glass_839f9c",
+              "metal_948b76",
+              "trim_e7d8bd",
+              "roof_748077",
+              "wood_8b7553"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 72800
+      },
+      {
+        "level": 1,
+        "file": "lod/C-06.medium.glb",
+        "bytes": 3727780,
+        "sha256": "3d3694f897dda85ddd07c0f997eb7cce8615e559e485e5ecc39ae1c9289729e1",
+        "floors": [
+          {
+            "meshes": 7,
+            "triangles": 14628,
+            "vertices": 7988,
+            "components": 337,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                3.4000000953674316,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_b47a56",
+              "wood_8b7553",
+              "glass_839f9c",
+              "metal_948b76",
+              "trim_e7d8bd",
+              "roof_748077",
+              "light_ffdea3"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 15428,
+            "vertices": 10792,
+            "components": 699,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                5.195000171661377,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_b47a56",
+              "brick_b47a56",
+              "glass_839f9c",
+              "metal_948b76",
+              "trim_e7d8bd",
+              "roof_748077",
+              "wood_8b7553"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 30056
+      },
+      {
+        "level": 2,
+        "file": "lod/C-06.low.glb",
+        "bytes": 1803496,
+        "sha256": "a3fd12c7b5bb0272989c8a8ffe57b3396f70cb62b04c41f825e9ad47fc307041",
+        "floors": [
+          {
+            "meshes": 6,
+            "triangles": 2548,
+            "vertices": 1700,
+            "components": 213,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                3.299999952316284,
+                6.664999961853027
+              ]
+            ],
+            "materials": [
+              "stone_b47a56",
+              "wood_8b7553",
+              "metal_948b76",
+              "glass_839f9c",
+              "trim_e7d8bd",
+              "roof_748077"
+            ],
+            "key": "1F",
+            "baseY": 0
+          },
+          {
+            "meshes": 7,
+            "triangles": 2116,
+            "vertices": 1408,
+            "components": 175,
+            "bounds": [
+              [
+                -6.550000190734863,
+                -0.20499999821186066,
+                -5.380000114440918
+              ],
+              [
+                6.550000190734863,
+                5.195000171661377,
+                5.364999771118164
+              ]
+            ],
+            "materials": [
+              "stone_b47a56",
+              "brick_b47a56",
+              "glass_839f9c",
+              "metal_948b76",
+              "trim_e7d8bd",
+              "roof_748077",
+              "wood_8b7553"
+            ],
+            "key": "2F",
+            "baseY": 3.3
+          }
+        ],
+        "triangles": 4664
+      }
+    ],
+    "authored": "Blender 4.5.5 LTS",
+    "recipe": "C-06",
+    "floors": 2
+  }
+]

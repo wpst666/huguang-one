@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>湖光壹号 · 数字沙盘</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b141b'/%3E%3Cpath d='M6 21c4-6 6-9 9-9s5 5 11 5' stroke='%237fd8e8' stroke-width='2' fill='none'/%3E%3Ccircle cx='22' cy='11' r='3' fill='%23d6b57c'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/three.module.js",
+          "three/addons/": "./vendor/three/examples/jsm/",
+          "rocketbox-threejs": "./vendor/rocketbox/index.js",
+          "three/examples/jsm/": "./vendor/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="stage">
+      <canvas id="scene" aria-label="湖光壹号小区三维数字沙盘"></canvas>
+      <div class="stage__vignette" aria-hidden="true"></div>
+      <div class="stage__grain" aria-hidden="true"></div>
+    </main>
+
+    <header class="brand">
+      <div class="brand__cn">湖光壹号</div>
+      <div class="brand__en">HUGUANG ONE <i></i> DIGITAL MODEL</div>
+      <div class="brand__rule"></div>
+    </header>
+
+    <aside class="panel panel--filter" id="filterPanel">
+      <div class="panel__head">
+        <span class="eyebrow">UNIT TYPE</span>
+        <h2>户型筛选</h2>
+      </div>
+      <div class="seg" id="filterSeg" role="group" aria-label="按户型筛选"></div>
+      <div class="legend" id="legend"></div>
+      <button class="btn filter-clear" id="btnClearFilter" type="button">重置筛选</button>
+      <p class="panel__note" id="filterNote">当前显示全部 16 栋</p>
+      <p class="panel__note panel__note--demo">演示数据 · 仅供参考</p>
+      <div class="status-legend" aria-hidden="true">
+        <span><i data-s="available"></i>在售</span>
+        <span><i data-s="reserved"></i>待售</span>
+        <span><i data-s="sold"></i>已售</span>
+        <span class="status-legend__hint">按栋定价</span>
+      </div>
+    </aside>
+
+    <aside class="panel panel--community" id="communityPanel" aria-hidden="true">
+      <div class="panel__head">
+        <span class="eyebrow">COMMUNITY · 社区配套</span>
+        <h2>生活配套</h2>
+        <p class="plan__note">勾选控制社区分组显隐</p>
+      </div>
+      <div class="community-list" id="communityGroups">
+        <label><input type="checkbox" data-community="commercial" checked> 商业街 / 商铺</label>
+        <label><input type="checkbox" data-community="park" checked> 环湖公园 / 广场</label>
+        <label><input type="checkbox" data-community="public" checked> 公共服务</label>
+        <label><input type="checkbox" data-community="sports" checked> 运动与儿童</label>
+        <label><input type="checkbox" data-community="pet" checked> 宠物设施</label>
+        <label><input type="checkbox" data-community="roads" checked> 道路与景观</label>
+      </div>
+      <div class="plan__actions">
+        <button class="btn" id="btnCommunityClose" type="button">关闭</button>
+      </div>
+    </aside>
+
+    <aside class="panel panel--park" id="parkPanel" aria-hidden="true">
+      <div class="panel__head">
+        <span class="eyebrow">LAKESIDE PARK · 环湖公园</span>
+        <h2>公园互动</h2>
+        <p class="plan__note">点击切换设施状态；也可直接点击湖面设施。</p>
+      </div>
+      <div class="park-actions">
+        <button type="button" class="park-action is-active" data-park-action="fountain"><b>中央喷泉</b><span>喷泉表演</span></button>
+        <button type="button" class="park-action is-active" data-park-action="boats"><b>游船巡游</b><span>脚踏船环湖</span></button>
+        <button type="button" class="park-action is-active" data-park-action="carousel"><b>儿童转马</b><span>亲子设施</span></button>
+        <button type="button" class="park-action is-active" data-park-action="fitness"><b>健身器材</b><span>扭腰盘转动</span></button>
+      </div>
+      <div class="park-facilities">
+        <span>四岸步道</span><span>景观桥</span><span>游船码头</span><span>儿童乐园</span><span>老年健身</span><span>娱乐广场</span><span>宠物饮水</span>
+      </div>
+      <div class="plan__actions">
+        <button class="btn" id="btnParkClose" type="button">关闭</button>
+      </div>
+    </aside>
+
+    <aside class="panel panel--plan" id="planPanel" aria-hidden="true">
+      <div class="panel__head">
+        <span class="eyebrow">FLOOR PLAN · 户型</span>
+        <h2 id="planTitle">A-01 · 1F</h2>
+        <p class="plan__note" id="planNote">会客、餐厨与家庭起居</p>
+      </div>
+      <canvas class="plan__canvas" id="planCanvas" width="300" height="220"></canvas>
+      <div class="seg seg--row" id="planUnits"></div>
+      <div class="floor-tabs" id="planFloors"></div>
+      <ul class="roomlist" id="roomList"></ul>
+      <div class="plan__actions">
+        <button class="btn" id="btnPlanBack" type="button">返回楼栋</button>
+        <button class="btn btn--primary" id="btnPlanWalk" type="button">进入室内</button>
+      </div>
+    </aside>
+    <section class="masterplan" id="masterplanPanel" aria-hidden="true" aria-label="社区总平面图" hidden>
+      <div class="masterplan__sheet">
+        <div class="masterplan__head">
+          <div><span class="eyebrow">SITE MASTERPLAN · 总平面</span><h2>湖光壹号 · 社区规划图</h2><p>16 栋可选别墅与三维沙盘使用同一坐标。点击楼栋查看房源。</p></div>
+          <div class="masterplan__actions"><button class="btn" id="btnMasterplanDownload" type="button">下载 SVG</button><button class="btn btn--primary" id="btnMasterplanClose" type="button">返回沙盘</button></div>
+        </div>
+        <div class="masterplan__map" id="masterplanCanvas"></div>
+        <div class="masterplan__legend"><span><i class="masterplan__key" style="background:#8dc1c7"></i>湖景公园</span><span><i class="masterplan__key" style="background:#f8f2dd"></i>16 栋别墅</span><span><i class="masterplan__key" style="background:#caa875"></i>生活配套</span><span><i class="masterplan__key" style="background:#52616c"></i>外围城市道路</span><small>规划演示图 · 非施工图</small></div>
+      </div>
+    </section>
+    <aside class="panel panel--info" id="infoPanel" aria-hidden="true">
+      <div class="info__top">
+        <div>
+          <span class="eyebrow">SELECTED · 已选楼栋</span>
+          <div class="info__id" id="infoId">A-01</div>
+          <div class="info__name" id="infoName">A 型 · 临湖独栋</div>
+        </div>
+        <span class="badge" id="infoStatus" data-status="在售">在售</span>
+      </div>
+      <p class="info__meta" id="infoMeta">样板房 · 精装交付</p>
+
+      <dl class="info__grid">
+        <div><dt>建筑面积</dt><dd><span id="infoArea">286</span><i>m²</i></dd></div>
+        <div><dt>楼层</dt><dd id="infoFloors">B1 / 1F / 2F / 3F</dd></div>
+        <div class="wide"><dt>朝向 · 景观</dt><dd id="infoView">南向 · 一线湖景</dd></div>
+        <div><dt>花园面积</dt><dd><span id="infoGarden">236</span><i>m²</i></dd></div>
+        <div><dt>车位</dt><dd id="infoParking">2</dd></div>
+        <div><dt>整栋单价</dt><dd><span id="infoUnitPrice">44,755</span><i>元/㎡</i></dd></div>
+        <div><dt>整栋总价</dt><dd class="gold"><span id="infoPrice">1280</span><i>万</i></dd></div>
+        <div class="wide" id="infoSoldWrap" hidden><dt>售出时间</dt><dd id="infoSoldAt">--</dd></div>
+      </dl>
+
+      <div class="floors" id="floorList"></div>
+      <p class="floor-hint">点击楼层可查看该层户型平面</p>
+
+      <div class="info__actions">
+        <button class="btn btn--primary" id="btnExplode" type="button">楼层分解</button>
+        <button class="btn" id="btnCompareAdd" type="button">加入对比</button>
+        <button class="btn" id="btnShare" type="button">分享</button>
+        <button class="btn" id="btnOverview2" type="button">返回全景</button>
+      </div>
+    </aside>
+
+    <aside class="panel panel--sales" id="salesPanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">SALES · 销控表</span>
+        <button class="sales__close" id="btnSalesClose" type="button" aria-label="关闭销控">×</button>
+      </div>
+      <div class="sales__title">
+        <b id="salesTitle">A-01</b>
+        <span id="salesSummary">在售 3 · 锁定 1 · 已售 1</span>
+      </div>
+      <div class="sales__table" id="salesTable"></div>
+      <div class="sales__detail" id="salesDetail">选择一套房查看详情</div>
+      <div class="sales__loan">
+        <div class="sales__loan-head"><span>按揭测算</span><span id="loanBase">总价 -- 万</span></div>
+        <label class="sales__row"><span>首付 <b id="loanDownLabel">30%</b></span><input type="range" id="loanDown" min="20" max="60" step="5" value="30" /></label>
+        <label class="sales__row"><span>年限 <b id="loanYearsLabel">30 年</b></span><input type="range" id="loanYears" min="10" max="30" step="5" value="30" /></label>
+        <div class="sales__loan-grid">
+          <div><span>首付</span><b id="loanDownAmount">--</b></div>
+          <div><span>贷款</span><b id="loanAmount">--</b></div>
+          <div><span>月供</span><b id="loanMonthly">--</b></div>
+          <div><span>总利息</span><b id="loanInterest">--</b></div>
+        </div>
+        <p class="sales__note">商贷 3.1% · 等额本息，仅供参考</p>
+      </div>
+    </aside>
+
+    <aside class="panel panel--recommend" id="recommendPanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">SMART MATCH · 智能选房</span>
+        <button class="sales__close" id="btnRecommendClose" type="button" aria-label="关闭选房">×</button>
+      </div>
+      <div class="rec__form">
+        <div class="rec__grid">
+          <label class="rec__field"><span>预算（万）</span><div class="rec__range"><input id="recBudgetMin" type="number" min="0" step="10" value="600" /><i>—</i><input id="recBudgetMax" type="number" min="0" step="10" value="1600" /></div></label>
+          <label class="rec__field"><span>建筑面积（㎡）</span><div class="rec__range"><input id="recAreaMin" type="number" min="0" step="5" value="170" /><i>—</i><input id="recAreaMax" type="number" min="0" step="5" value="340" /></div></label>
+        </div>
+        <div class="rec__field"><span>户型类型</span><div class="rec__chips" id="recTypes"><button type="button" data-type="A" class="is-on">A 临湖独栋</button><button type="button" data-type="B" class="is-on">B 湖景双拼</button><button type="button" data-type="C" class="is-on">C 林间联排</button></div></div>
+        <div class="rec__field"><span>景观类型</span><div class="rec__chips" id="recViews"><button type="button" data-view="一线湖景">一线湖景</button><button type="button" data-view="湖景">湖景</button><button type="button" data-view="园林">园林</button></div></div>
+        <div class="rec__grid rec__grid--four">
+          <label class="rec__field"><span>朝向</span><select id="recOrientation"><option value="">不限</option><option value="南">南向</option><option value="东南">东南向</option><option value="西南">西南向</option></select></label>
+          <label class="rec__field"><span>花园≥（㎡）</span><input id="recGarden" type="number" min="0" step="10" value="0" /></label>
+          <label class="rec__field"><span>车位≥</span><input id="recParking" type="number" min="0" step="1" value="0" /></label>
+          <label class="rec__field"><span>冬季日照≥（h）</span><input id="recSun" type="number" min="0" max="8" step="0.5" value="0" /></label>
+        </div>
+        <details class="rec__weights">
+          <summary>评分权重（默认 30 / 25 / 20 / 15 / 10）</summary>
+          <label>预算匹配 <b id="wBudgetVal">30%</b><input id="wBudget" type="range" min="0" max="100" value="30" /></label>
+          <label>日照采光 <b id="wSunVal">25%</b><input id="wSun" type="range" min="0" max="100" value="25" /></label>
+          <label>景观条件 <b id="wViewVal">20%</b><input id="wView" type="range" min="0" max="100" value="20" /></label>
+          <label>户型面积 <b id="wAreaVal">15%</b><input id="wArea" type="range" min="0" max="100" value="15" /></label>
+          <label>配套距离 <b id="wFacilitiesVal">10%</b><input id="wFacilities" type="range" min="0" max="100" value="10" /></label>
+        </details>
+        <button class="btn btn--primary rec__submit" id="btnRecCompute" type="button">开始匹配</button>
+        <p class="rec__note">评分由预算、日照、景观、面积、配套五项加权计算，演示数据仅供参考。</p>
+      </div>
+      <div class="rec__results" id="recResults"></div>
+    </aside>
+
+    <aside class="panel panel--sun" id="sunPanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">SUN · 日照模拟</span>
+        <button class="sales__close" id="btnSunClose" type="button" aria-label="关闭日照">×</button>
+      </div>
+      <div class="sun__time">
+        <b id="sunTime">12:00</b>
+        <div class="sun__seasons" id="sunSeasons">
+          <button type="button" data-season="spring">春分</button>
+          <button type="button" data-season="summer" class="is-active">夏至</button>
+          <button type="button" data-season="autumn">秋分</button>
+          <button type="button" data-season="winter">冬至</button>
+        </div>
+      </div>
+      <input type="range" id="sunSlider" min="8" max="18" step="0.5" value="12" />
+      <div class="sun__quick" id="sunQuick">
+        <button type="button" data-hour="9">09:00</button>
+        <button type="button" data-hour="12">12:00</button>
+        <button type="button" data-hour="16">16:00</button>
+      </div>
+      <p class="setting-note">北京 · 39.9042°N / 116.4074°E · 北京时间 UTC+8<br>世界 +X 为东，+Z 为北；方位角以南为 0°、向西为正。</p>
+      <label class="sun__date"><span>日期</span><input type="date" id="sunDate" value="2026-06-21" /></label>
+      <div class="sun__row"><span>日出 / 日落</span><b id="sunTimes">-- / --</b></div>
+      <div class="sun__row"><span>白昼时长</span><b id="sunDaylight">--</b></div>
+      <div class="sun__row"><span>本栋阴影覆盖</span><b id="sunShadow">--</b></div>
+      <button class="btn" id="btnSunShadow" type="button">计算本栋阴影覆盖</button>
+      <div class="sun__row"><span>太阳高度角</span><b id="sunAltitude">--°</b></div>
+      <div class="sun__row"><span>方位角</span><b id="sunAzimuth">--°</b></div>
+      <p class="sun__analysis" id="sunAnalysis">选择一栋楼，查看主朝向有效日照。</p>
+    </aside>
+
+    <aside class="panel panel--compare" id="comparePanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">COMPARE · 楼栋对比</span>
+        <button class="sales__close" id="btnCompareClose" type="button" aria-label="关闭对比">×</button>
+      </div>
+      <div class="compare__body">
+        <div class="compare__table-wrap"><table class="compare__table" id="compareTable"></table></div>
+        <div class="compare__radar"><canvas id="compareRadar" width="380" height="320"></canvas><p class="compare__hint">雷达图越靠外越优 · ★ 为该项最优</p></div>
+      </div>
+    </aside>
+
+    <div class="compare-tray" id="compareTray" aria-hidden="true">
+      <span class="compare-tray__label">对比</span>
+      <div class="compare-tray__chips" id="compareChips"></div>
+      <button class="btn btn--primary" id="btnCompareOpen" type="button">开始对比</button>
+      <button class="btn" id="btnCompareClear" type="button">清空</button>
+    </div>
+
+    <aside class="panel panel--analysis" id="analysisPanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">SPATIAL · 空间分析</span>
+        <button class="sales__close" id="btnAnalysisClose" type="button" aria-label="关闭分析">×</button>
+      </div>
+      <div class="analysis__tabs" id="analysisTabs">
+        <button type="button" data-tab="view" class="is-on">景观视野</button>
+        <button type="button" data-tab="facility">配套路线</button>
+        <button type="button" data-tab="zone">空间分区</button>
+        <button type="button" data-tab="sun">日照阴影</button>
+      </div>
+      <div class="analysis__tab is-on" data-tab="view">
+        <label class="rec__field"><span>选择楼栋</span><select id="analysisViewBuilding"></select></label>
+        <button class="btn btn--primary" id="btnAnalysisView" type="button">计算湖景视野</button>
+        <p class="analysis__result" id="analysisViewResult">选择楼栋后计算湖岸可视比例与遮挡楼栋。</p>
+        <ul class="analysis__list" id="analysisViewRanking"></ul>
+      </div>
+      <div class="analysis__tab" data-tab="facility">
+        <label class="rec__field"><span>选择楼栋</span><select id="analysisFacilityBuilding"></select></label>
+        <ul class="analysis__list" id="analysisFacilityList"></ul>
+        <button class="btn" id="btnAnalysisRouteClear" type="button">清除路线</button>
+        <p class="analysis__result" id="analysisRouteResult">点击设施后的「画路线」查看步行路径与距离。</p>
+      </div>
+      <div class="analysis__tab" data-tab="zone">
+        <label class="analysis__check"><input type="checkbox" id="chkZones" /> 在三维中显示空间分区</label>
+        <ul class="analysis__legend" id="analysisZoneLegend"></ul>
+      </div>
+      <div class="analysis__tab" data-tab="sun">
+        <p class="analysis__result">日照季节、日期、时间使用顶部「日照」面板控制；这里计算当前楼栋的阴影覆盖。</p>
+        <button class="btn btn--primary" id="btnAnalysisShadow" type="button">计算本栋阴影覆盖率</button>
+        <p class="analysis__result" id="analysisShadowResult">阴影按楼栋周边 25 个采样点逐时计算。</p>
+        <ul class="analysis__list" id="analysisSunRanking"></ul>
+      </div>
+    </aside>
+
+    <aside class="panel panel--env" id="envPanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">ENVIRONMENT · 昼夜天气</span>
+        <button class="btn env__back" id="btnEnvBack" type="button">返回天气</button>
+        <button class="sales__close" id="btnEnvClose" type="button" aria-label="关闭环境">×</button>
+      </div>
+      <div class="env__time"><b id="envTime">12:00</b><span id="envPhase">白天</span></div>
+      <input type="range" id="envHour" min="0" max="24" step="0.25" value="12" />
+      <div class="env__quick" id="envQuick">
+        <button type="button" data-hour="6">06:00</button>
+        <button type="button" data-hour="12">12:00</button>
+        <button type="button" data-hour="18">18:00</button>
+        <button type="button" data-hour="21">21:00</button>
+      </div>
+      <div class="env__weather" id="envWeather">
+        <button type="button" data-weather="clear" class="is-on">晴天</button>
+        <button type="button" data-weather="partlyCloudy">多云</button>
+        <button type="button" data-weather="overcast">阴天</button>
+        <button type="button" data-weather="rain">雨天</button>
+        <button type="button" data-weather="heavyRain">大雨</button>
+        <button type="button" data-weather="snow">雪天</button>
+        <button type="button" data-weather="fog">雾天</button>
+        <button type="button" data-weather="thunder">雷暴</button>
+      </div>
+      <p class="env__note">手动模拟天气，不覆盖真实天气数据</p>
+      <div class="sun__row"><span>太阳高度角</span><b id="envAltitude">--</b></div>
+      <div class="sun__row"><span>夜景灯光</span><b id="envLightsLabel">--</b></div>
+      <label class="analysis__check"><input type="checkbox" id="envAuto" checked /> 真实时间 ×2（1 天 = 2 天）</label>
+      <label class="analysis__check"><input type="checkbox" id="envLights" checked /> 启用夜景灯光</label>
+    </aside>
+
+    <aside class="panel panel--stats" id="statsPanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">DATA · 数据统计</span>
+        <button class="sales__close" id="btnStatsClose" type="button" aria-label="关闭统计">×</button>
+      </div>
+      <div class="stats__cards" id="statsCards"></div>
+      <div class="stats__section"><h3>销售状态</h3><div id="statsStatus"></div></div>
+      <div class="stats__section"><h3>户型 × 销售状态</h3><div id="statsType"></div></div>
+      <div class="stats__section"><h3>价格分布</h3><div id="statsPrice"></div></div>
+      <div class="stats__section"><h3>面积分布</h3><div id="statsArea"></div></div>
+      <div class="stats__section"><h3>楼栋价格对比</h3><div id="statsBuildings"></div></div>
+      <div class="stats__section"><h3>销售状态变化</h3><div id="statsHistory"></div></div>
+    </aside>
+
+    <aside class="panel panel--weather" id="weatherPanel" aria-hidden="true">
+      <div class="sales__head">
+        <span class="eyebrow">WEATHER · 天气</span>
+        <button class="sales__close" id="btnWeatherClose" type="button" aria-label="关闭天气">×</button>
+      </div>
+      <div class="weather__current">
+        <div class="weather__city" id="weatherCity">北京 · Asia/Shanghai</div>
+        <div class="weather__temp"><b id="weatherTemp">--</b><i>°C</i></div>
+        <div class="weather__kind" id="weatherKind">--</div>
+        <div class="weather__meta" id="weatherMeta">体感 -- · 湿度 -- · 风 --</div>
+      </div>
+      <div class="weather__badges">
+        <span id="weatherModeBadge" data-mode="real">真实天气</span>
+        <span id="weatherCachedBadge">--</span>
+        <span id="weatherUpdated"></span>
+      </div>
+      <div class="weather__actions">
+        <button type="button" id="btnWeatherRefresh">刷新</button>
+        <button type="button" id="btnWeatherReal">真实</button>
+        <button type="button" id="btnWeatherSim">模拟</button>
+      </div>
+      <div class="weather__daily" id="weatherDaily"></div>
+      <div class="weather__hourly" id="weatherHourly"></div>
+      <p class="weather__error" id="weatherError"></p>
+    </aside>
+
+    <div class="tour-caption" id="tourCaption" aria-hidden="true">
+      <span class="tour-caption__index" id="tourIndex">01 / 08</span>
+      <b id="tourTitle">迎宾 · 社区入口</b>
+      <p id="tourText">湖光壹号，低密纯墅区。</p>
+    </div>
+    <div class="tourbar" id="tourBar" aria-hidden="true">
+      <button type="button" id="btnTourPrev">上一段</button>
+      <button type="button" id="btnTourPlay">暂停</button>
+      <button type="button" id="btnTourNext">下一段</button>
+      <button type="button" id="btnTourExit">退出讲解</button>
+    </div>
+    <nav class="toolbar main-navigation" id="mainNavigation" aria-label="主导航">
+<div class="nav-item" data-contexts="overview selecting planning walking inside shop"><button class="nav-primary" type="button" id="nav-overview" aria-expanded="false" aria-controls="menu-overview">社区总览 <span aria-hidden="true">⌄</span></button><div class="nav-popover" id="menu-overview" hidden><button class="nav-action" id="btnMasterplan" type="button">社区总平面</button><button class="nav-action" id="btnOverview" type="button">返回全景</button></div></div>
+<div class="nav-item" data-contexts="overview selecting"><button class="nav-primary" type="button" id="nav-select" aria-expanded="false" aria-controls="menu-select">智慧选房 <span aria-hidden="true">⌄</span></button><div class="nav-popover" id="menu-select" hidden><button class="nav-action" id="btnFilterNav" type="button">户型筛选</button><button class="nav-action" id="btnRecommend" type="button">房源推荐</button><button class="nav-action" id="btnCompareNav" type="button">房源对比</button><button class="nav-action" id="btnAnalysis" type="button">空间分析</button><button class="nav-action" id="btnStats" type="button">销售统计</button></div></div>
+<div class="nav-item" data-contexts="overview selecting"><button class="nav-primary" type="button" id="nav-amenities" aria-expanded="false" aria-controls="menu-amenities">生活配套 <span aria-hidden="true">⌄</span></button><div class="nav-popover" id="menu-amenities" hidden><button class="nav-action" id="btnCommercialNav" type="button">商业街</button><button class="nav-action" id="btnPark" type="button">环湖公园</button><button class="nav-action" id="btnCommunity" type="button">公共设施</button></div></div>
+<div class="nav-item" data-contexts="overview selecting walking"><button class="nav-primary" type="button" id="nav-environment" aria-expanded="false" aria-controls="menu-environment">环境模拟 <span aria-hidden="true">⌄</span></button><div class="nav-popover" id="menu-environment" hidden><button class="nav-action" id="btnWeather" type="button">天气与预报</button><button class="nav-action" id="btnEnvironmentNav" type="button">昼夜模拟</button><button class="nav-action" id="btnSun" type="button">日照分析</button></div></div>
+<div class="nav-item" data-contexts="overview selecting walking inside shop"><button class="nav-primary" type="button" id="nav-roam" aria-expanded="false" aria-controls="menu-roam">自由漫游 <span aria-hidden="true">⌄</span></button><div class="nav-popover" id="menu-roam" hidden><button class="nav-action" id="btnWalk" type="button">第一人称</button><button class="nav-action" id="btnWalkThird" type="button">第三人称</button></div></div>
+<div class="nav-item" data-contexts="overview selecting"><button class="nav-primary" type="button" id="nav-tour" aria-expanded="false" aria-controls="menu-tour">智能讲解 <span aria-hidden="true">⌄</span></button><div class="nav-popover" id="menu-tour" hidden><button class="nav-action" id="btnTour" type="button">自动巡游</button><button class="nav-action" id="btnProjectInfo" type="button">项目介绍</button></div></div>
+<div class="nav-item" data-contexts="overview selecting planning walking inside shop"><button class="nav-primary" type="button" id="nav-settings" aria-expanded="false" aria-controls="menu-settings">设置 <span aria-hidden="true">⚙</span></button></div>
+</nav>
+<section class="settings-sheet" id="menu-settings" aria-labelledby="settingsTitle" hidden>
+<div class="compact-heading"><div><small>DISPLAY PREFERENCES</small><h2 id="settingsTitle">展示设置</h2></div><button type="button" data-close-settings aria-label="关闭设置">×</button></div>
+<label class="setting-field" for="displayQuality">画质与人物配置<select id="displayQuality"><option value="low">流畅</option><option value="medium">均衡</option><option value="high">高清</option></select></label>
+<p class="setting-note">同步调整画面精度与人流密度</p><a class="setting-link" href="./plan.html">轻量总平面 <span aria-hidden="true">↗</span></a>
+<a class="setting-link" id="btnAdmin" href="/admin" target="_blank" rel="noopener">后台管理 <span aria-hidden="true">↗</span></a>
+<button class="setting-toggle" id="btnLabels" type="button" aria-pressed="true">楼栋标识 <span data-label-state>已开启</span></button>
+<details class="performance-details" id="performanceDetails"><summary>性能统计</summary><div id="performanceContent"></div><div id="peopleDiagnostics"><span id="peopleCount"></span></div></details></section>
+<section class="project-sheet settings-sheet" id="projectInfo" aria-labelledby="projectInfoTitle" hidden>
+<div class="compact-heading"><div><small>HUGUANG ONE</small><h2 id="projectInfoTitle">湖光壹号</h2></div><button type="button" data-close-project aria-label="关闭项目介绍">×</button></div>
+<p>临湖而居，园中生活。</p><p>16栋别墅围绕中央湖景展开，连通园林步道、公共活动空间及23处商业与社区服务设施。</p><p class="setting-note">可通过智慧选房查看房源、对比楼栋，进入室内了解空间，或跟随自动巡游了解社区。展示内容为项目演示数据。</p></section>
+<div class="community-life" id="communityLife"><section class="life-drawer" id="lifeDrawer" aria-labelledby="lifeTitle" hidden>
+<div class="compact-heading"><div><small id="lifeSceneLabel">COMMUNITY LIFE</small><h2 id="lifeTitle">社区生活</h2></div><button type="button" id="btnLifeClose" aria-label="收起社区生活">×</button></div>
+<label class="setting-toggle">人物活动<input id="lifeEnabled" type="checkbox" checked></label>
+<label class="setting-field" for="lifeDensity">人流密度<select id="lifeDensity"><option value="low">舒适</option><option value="medium">适中</option><option value="high">活跃</option></select></label><p class="setting-note">与画质设置同步</p>
+<div id="lifeOutdoor"><button type="button" id="btnLifeDay" class="life-action">白天生活展示</button><label class="setting-field" for="lifeRegion">区域观察<select id="lifeRegion"><option value="plaza">中央广场</option><option value="lake">环湖公园</option><option value="children">亲子乐园</option><option value="senior">老年健身</option><option value="sports">运动场</option><option value="gate">社区入口</option><option value="commercial">商业街</option></select></label></div>
+<button type="button" id="btnLifeObserve" class="life-action">观察人物活动</button></section>
+<button class="life-trigger" id="btnCommunityLife" type="button" aria-expanded="false" aria-controls="lifeDrawer"><span class="life-indicator" aria-hidden="true"></span>社区生活<span aria-hidden="true">⌃</span></button></div>
+
+    <div class="walkbar walkbar--inside" id="interiorBar" aria-hidden="true">
+      <div class="walkbar__mode" id="interiorModes">
+        <button type="button" data-iview="first" class="is-active">第一人称</button>
+        <button type="button" data-iview="third">第三人称</button>
+      </div>
+      <span><b>WASD</b>移动</span>
+      <span><b>Shift</b>加速</span>
+      <span><b>空格</b>跳跃</span>
+      <span><b>拖拽</b>转向</span>
+      <button type="button" id="btnLeaveHouse" class="walkbar__leave">回到室外</button>
+      <span><b>Esc</b>返回户型</span>
+    </div>
+    <div class="activity-prompt" id="interiorPrompt" role="status" aria-live="polite" aria-hidden="true"></div>
+    <div class="room-badge" id="roomBadge" aria-hidden="true">
+      <span class="room-badge__floor" id="roomBadgeFloor">A-01 · 2F</span>
+      <span class="room-badge__room" id="roomBadgeRoom">主卧</span>
+    </div>
+    <div class="walkbar" id="walkBar" aria-hidden="true">
+      <div class="walkbar__mode">
+        <button type="button" data-walkmode="first" class="is-active">第一人称</button>
+        <button type="button" data-walkmode="third">第三人称</button>
+      </div>
+      <span><b>WASD</b>移动</span>
+      <span><b>空格</b>跳跃</span>
+      <span><b>Shift</b>加速</span>
+      <span><b>V</b>切换视角</span>
+      <span><b>Esc</b>退出</span>
+    </div>
+    <div class="activity-prompt" id="walkPrompt" role="status" aria-live="polite" aria-hidden="true"></div>
+    <div class="snow-hud" id="snowHud" aria-hidden="true">
+      <b id="snowDepthLabel">积雪 0 cm</b>
+      <span><b>B</b> 堆雪人</span>
+      <span><b>G</b> 扔雪球</span>
+      <span>雪人 <b id="snowmenCount">0</b></span>
+      <span>命中 <b id="snowHits">0</b></span>
+      <button type="button" id="btnSnowReset" hidden>复原雪人</button>
+    </div>
+
+    <div class="joystick" id="joystick" aria-hidden="true">
+      <div class="joystick__knob" id="joystickKnob"></div>
+    </div>
+    <div class="touch-actions" id="touchActions">
+      <button type="button" data-touch="view">视角</button>
+      <button type="button" data-touch="action">交互</button>
+      <button type="button" data-touch="exit">退出</button>
+    </div>
+
+    <div class="statusbar">
+      <span id="statFps">-- FPS</span>
+      <span class="dot"></span>
+      <span id="statDraw">-- draws</span>
+      <span class="dot"></span>
+      <span id="statTris">-- tris</span>
+      <span class="dot"></span>
+      <span id="syncState">实时连接中</span>
+    </div>
+
+    <footer class="hint">
+      <span><b>单击</b>楼栋查看房源</span>
+      <span><b>拖拽</b>旋转视角</span>
+      <span><b>滚轮</b>缩放</span>
+      <span><b>点击楼层</b>看户型</span>
+      <span><b>Esc</b>返回全景</span>
+    </footer>
+
+    <div class="tooltip" id="tooltip" aria-hidden="true"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <div class="loading" id="loading">
+      <div class="loading__inner">
+        <div class="loading__mark">湖光壹号</div>
+        <div class="loading__en">DIGITAL SITE MODEL</div>
+        <div class="loading__bar"><i id="loadingBar"></i></div>
+        <div class="loading__text" id="loadingText">正在构建沙盘场景…</div>
+      </div>
+    </div>
+
+    <noscript>本页面需要启用 JavaScript 与 WebGL2。</noscript>
+    <script type="module" src="./js/main.js?v=20261117"></script>
+  </body>
+</html>

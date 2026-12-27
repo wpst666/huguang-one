@@ -1,0 +1,1257 @@
+[
+  {
+    "id": "sofa-modern",
+    "family": "modern",
+    "file": "sofa-modern.glb",
+    "width": 2.2200000286102295,
+    "depth": 0.8550000190734863,
+    "height": 1.090000033378601,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 4468,
+    "trianglesLow": 979
+  },
+  {
+    "id": "bed-modern",
+    "family": "modern",
+    "file": "bed-modern.glb",
+    "width": 1.909999966621399,
+    "depth": 2.1499998569488525,
+    "height": 1.1200000047683716,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.5100000286102294,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 6660,
+    "trianglesLow": 1459
+  },
+  {
+    "id": "chair-modern",
+    "family": "modern",
+    "file": "chair-modern.glb",
+    "width": 0.47999998927116394,
+    "depth": 0.5,
+    "height": 0.9099999666213989,
+    "anchors": {},
+    "trianglesHigh": 1128,
+    "trianglesLow": 246
+  },
+  {
+    "id": "dining-modern",
+    "family": "modern",
+    "file": "dining-modern.glb",
+    "width": 1.4199999570846558,
+    "depth": 1.9900002479553223,
+    "height": 0.9099999666213989,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 5452,
+    "trianglesLow": 1196
+  },
+  {
+    "id": "wardrobe-modern",
+    "family": "modern",
+    "file": "wardrobe-modern.glb",
+    "width": 1.4199999570846558,
+    "depth": 0.6027942299842834,
+    "height": 2.119999885559082,
+    "anchors": {},
+    "trianglesHigh": 636,
+    "trianglesLow": 139
+  },
+  {
+    "id": "console-modern",
+    "family": "modern",
+    "file": "console-modern.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2072,
+    "trianglesLow": 520
+  },
+  {
+    "id": "pendant-modern",
+    "family": "modern",
+    "file": "pendant-modern.glb",
+    "width": 0.5600000023841858,
+    "depth": 0.560000091791153,
+    "height": 0.515000087578354,
+    "anchors": {},
+    "trianglesHigh": 476,
+    "trianglesLow": 104
+  },
+  {
+    "id": "dining-large-modern",
+    "family": "modern",
+    "file": "dining-large-modern.glb",
+    "width": 2.5199999809265137,
+    "depth": 2.1100000143051147,
+    "height": 0.9099999666213989,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 9964,
+    "trianglesLow": 2188
+  },
+  {
+    "id": "sofa-chinese",
+    "family": "chinese",
+    "file": "sofa-chinese.glb",
+    "width": 2.200000047683716,
+    "depth": 0.8499999940395355,
+    "height": 1.090000033378601,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 5928,
+    "trianglesLow": 1301
+  },
+  {
+    "id": "bed-chinese",
+    "family": "chinese",
+    "file": "bed-chinese.glb",
+    "width": 1.909999966621399,
+    "depth": 2.1499998569488525,
+    "height": 1.1199999898672104,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.5100000137090682,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 7576,
+    "trianglesLow": 1660
+  },
+  {
+    "id": "chair-chinese",
+    "family": "chinese",
+    "file": "chair-chinese.glb",
+    "width": 0.6328681409358978,
+    "depth": 0.5291416645050049,
+    "height": 0.9341546297073364,
+    "anchors": {},
+    "trianglesHigh": 1272,
+    "trianglesLow": 278
+  },
+  {
+    "id": "dining-chinese",
+    "family": "chinese",
+    "file": "dining-chinese.glb",
+    "width": 1.4928682446479797,
+    "depth": 2.0482834577560425,
+    "height": 0.9341546297073364,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 6028,
+    "trianglesLow": 1324
+  },
+  {
+    "id": "wardrobe-chinese",
+    "family": "chinese",
+    "file": "wardrobe-chinese.glb",
+    "width": 1.4199999570846558,
+    "depth": 0.6027942299842834,
+    "height": 2.119999885559082,
+    "anchors": {},
+    "trianglesHigh": 4020,
+    "trianglesLow": 883
+  },
+  {
+    "id": "console-chinese",
+    "family": "chinese",
+    "file": "console-chinese.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2072,
+    "trianglesLow": 520
+  },
+  {
+    "id": "pendant-chinese",
+    "family": "chinese",
+    "file": "pendant-chinese.glb",
+    "width": 0.5669254660606384,
+    "depth": 0.5669255554676056,
+    "height": 0.7023890446479975,
+    "anchors": {},
+    "trianglesHigh": 1380,
+    "trianglesLow": 387
+  },
+  {
+    "id": "dining-large-chinese",
+    "family": "chinese",
+    "file": "dining-large-chinese.glb",
+    "width": 2.5199999809265137,
+    "depth": 2.1682833433151245,
+    "height": 0.9341546297073364,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 11116,
+    "trianglesLow": 2444
+  },
+  {
+    "id": "sofa-french",
+    "family": "french",
+    "file": "sofa-french.glb",
+    "width": 2.2200000286102295,
+    "depth": 0.8550000190734863,
+    "height": 1.1299073696136475,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 4804,
+    "trianglesLow": 1053
+  },
+  {
+    "id": "bed-french",
+    "family": "french",
+    "file": "bed-french.glb",
+    "width": 2.0328376293182373,
+    "depth": 2.1499998569488525,
+    "height": 1.318000078201294,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.5100000286102294,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 6876,
+    "trianglesLow": 1505
+  },
+  {
+    "id": "chair-french",
+    "family": "french",
+    "file": "chair-french.glb",
+    "width": 0.5211769342422485,
+    "depth": 0.49000000953674316,
+    "height": 1.025516390800476,
+    "anchors": {},
+    "trianglesHigh": 3436,
+    "trianglesLow": 754
+  },
+  {
+    "id": "dining-french",
+    "family": "french",
+    "file": "dining-french.glb",
+    "width": 1.3811769485473633,
+    "depth": 1.970000147819519,
+    "height": 1.025516390800476,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 14224,
+    "trianglesLow": 3126
+  },
+  {
+    "id": "wardrobe-french",
+    "family": "french",
+    "file": "wardrobe-french.glb",
+    "width": 1.4900000095367432,
+    "depth": 0.6277942061424255,
+    "height": 2.1750001907348633,
+    "anchors": {},
+    "trianglesHigh": 2328,
+    "trianglesLow": 510
+  },
+  {
+    "id": "console-french",
+    "family": "french",
+    "file": "console-french.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2264,
+    "trianglesLow": 562
+  },
+  {
+    "id": "pendant-french",
+    "family": "french",
+    "file": "pendant-french.glb",
+    "width": 0.6884346008300781,
+    "depth": 0.7135705649852753,
+    "height": 0.5800000371837761,
+    "anchors": {},
+    "trianglesHigh": 3460,
+    "trianglesLow": 757
+  },
+  {
+    "id": "dining-large-french",
+    "family": "french",
+    "file": "dining-large-french.glb",
+    "width": 2.5840001106262207,
+    "depth": 2.0900001525878906,
+    "height": 1.025516390800476,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 28164,
+    "trianglesLow": 6193
+  },
+  {
+    "id": "sofa-japanese",
+    "family": "japanese",
+    "file": "sofa-japanese.glb",
+    "width": 2.21999990940094,
+    "depth": 0.8550000190734863,
+    "height": 0.8500000238418579,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.47,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 5032,
+    "trianglesLow": 1133
+  },
+  {
+    "id": "bed-japanese",
+    "family": "japanese",
+    "file": "bed-japanese.glb",
+    "width": 1.909999966621399,
+    "depth": 2.1499998569488525,
+    "height": 0.8000000417232513,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.4099999988079071,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 7576,
+    "trianglesLow": 1661
+  },
+  {
+    "id": "chair-japanese",
+    "family": "japanese",
+    "file": "chair-japanese.glb",
+    "width": 0.47999998927116394,
+    "depth": 0.5,
+    "height": 0.9099999666213989,
+    "anchors": {},
+    "trianglesHigh": 1128,
+    "trianglesLow": 246
+  },
+  {
+    "id": "dining-japanese",
+    "family": "japanese",
+    "file": "dining-japanese.glb",
+    "width": 1.4199999570846558,
+    "depth": 1.9900002479553223,
+    "height": 0.9099999666213989,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 5452,
+    "trianglesLow": 1198
+  },
+  {
+    "id": "wardrobe-japanese",
+    "family": "japanese",
+    "file": "wardrobe-japanese.glb",
+    "width": 1.4199999570846558,
+    "depth": 0.6027942299842834,
+    "height": 2.119999885559082,
+    "anchors": {},
+    "trianglesHigh": 636,
+    "trianglesLow": 137
+  },
+  {
+    "id": "console-japanese",
+    "family": "japanese",
+    "file": "console-japanese.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2072,
+    "trianglesLow": 520
+  },
+  {
+    "id": "pendant-japanese",
+    "family": "japanese",
+    "file": "pendant-japanese.glb",
+    "width": 0.5669254660606384,
+    "depth": 0.5669255554676056,
+    "height": 0.7023890446479975,
+    "anchors": {},
+    "trianglesHigh": 1380,
+    "trianglesLow": 387
+  },
+  {
+    "id": "dining-large-japanese",
+    "family": "japanese",
+    "file": "dining-large-japanese.glb",
+    "width": 2.5199999809265137,
+    "depth": 2.1100000143051147,
+    "height": 0.9099999666213989,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 9964,
+    "trianglesLow": 2190
+  },
+  {
+    "id": "sofa-mediterranean",
+    "family": "mediterranean",
+    "file": "sofa-mediterranean.glb",
+    "width": 2.2200000286102295,
+    "depth": 0.8550000190734863,
+    "height": 1.090000033378601,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 4468,
+    "trianglesLow": 1007
+  },
+  {
+    "id": "bed-mediterranean",
+    "family": "mediterranean",
+    "file": "bed-mediterranean.glb",
+    "width": 1.909999966621399,
+    "depth": 2.1499998569488525,
+    "height": 1.1200000047683716,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.5100000286102294,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 5760,
+    "trianglesLow": 1262
+  },
+  {
+    "id": "chair-mediterranean",
+    "family": "mediterranean",
+    "file": "chair-mediterranean.glb",
+    "width": 0.47999998927116394,
+    "depth": 0.49000000953674316,
+    "height": 0.9002277851104736,
+    "anchors": {},
+    "trianglesHigh": 1192,
+    "trianglesLow": 260
+  },
+  {
+    "id": "dining-mediterranean",
+    "family": "mediterranean",
+    "file": "dining-mediterranean.glb",
+    "width": 1.3600000143051147,
+    "depth": 1.9700000286102295,
+    "height": 0.9002277851104736,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 5248,
+    "trianglesLow": 1152
+  },
+  {
+    "id": "wardrobe-mediterranean",
+    "family": "mediterranean",
+    "file": "wardrobe-mediterranean.glb",
+    "width": 1.4199999570846558,
+    "depth": 0.6027942299842834,
+    "height": 2.119999885559082,
+    "anchors": {},
+    "trianglesHigh": 636,
+    "trianglesLow": 139
+  },
+  {
+    "id": "console-mediterranean",
+    "family": "mediterranean",
+    "file": "console-mediterranean.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2072,
+    "trianglesLow": 520
+  },
+  {
+    "id": "pendant-mediterranean",
+    "family": "mediterranean",
+    "file": "pendant-mediterranean.glb",
+    "width": 0.5600000023841858,
+    "depth": 0.560000091791153,
+    "height": 0.515000087578354,
+    "anchors": {},
+    "trianglesHigh": 476,
+    "trianglesLow": 104
+  },
+  {
+    "id": "dining-large-mediterranean",
+    "family": "mediterranean",
+    "file": "dining-large-mediterranean.glb",
+    "width": 2.5840001106262207,
+    "depth": 2.0900001525878906,
+    "height": 0.9002277851104736,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 10212,
+    "trianglesLow": 2245
+  },
+  {
+    "id": "sofa-american",
+    "family": "american",
+    "file": "sofa-american.glb",
+    "width": 2.3400001525878906,
+    "depth": 0.880000114440918,
+    "height": 1.090000033378601,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 5164,
+    "trianglesLow": 1131
+  },
+  {
+    "id": "bed-american",
+    "family": "american",
+    "file": "bed-american.glb",
+    "width": 1.909999966621399,
+    "depth": 2.1499998569488525,
+    "height": 1.1199999898672104,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.5100000137090682,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 6660,
+    "trianglesLow": 1459
+  },
+  {
+    "id": "chair-american",
+    "family": "american",
+    "file": "chair-american.glb",
+    "width": 0.5099999904632568,
+    "depth": 0.5339168608188629,
+    "height": 1.0090525150299072,
+    "anchors": {},
+    "trianglesHigh": 1456,
+    "trianglesLow": 318
+  },
+  {
+    "id": "dining-american",
+    "family": "american",
+    "file": "dining-american.glb",
+    "width": 1.4199999570846558,
+    "depth": 2.0578337907791138,
+    "height": 1.0090525150299072,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 6956,
+    "trianglesLow": 1528
+  },
+  {
+    "id": "wardrobe-american",
+    "family": "american",
+    "file": "wardrobe-american.glb",
+    "width": 1.4199999570846558,
+    "depth": 0.6027942299842834,
+    "height": 2.119999885559082,
+    "anchors": {},
+    "trianglesHigh": 2140,
+    "trianglesLow": 469
+  },
+  {
+    "id": "console-american",
+    "family": "american",
+    "file": "console-american.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2264,
+    "trianglesLow": 562
+  },
+  {
+    "id": "pendant-american",
+    "family": "american",
+    "file": "pendant-american.glb",
+    "width": 0.5600000023841858,
+    "depth": 0.5600000321865082,
+    "height": 0.5150000279737093,
+    "anchors": {},
+    "trianglesHigh": 476,
+    "trianglesLow": 103
+  },
+  {
+    "id": "dining-large-american",
+    "family": "american",
+    "file": "dining-large-american.glb",
+    "width": 2.5199999809265137,
+    "depth": 2.177833914756775,
+    "height": 1.0090525150299072,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 12780,
+    "trianglesLow": 2810
+  },
+  {
+    "id": "sofa-english",
+    "family": "english",
+    "file": "sofa-english.glb",
+    "width": 2.3400001525878906,
+    "depth": 0.880000114440918,
+    "height": 1.090000033378601,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 12916,
+    "trianglesLow": 2866
+  },
+  {
+    "id": "bed-english",
+    "family": "english",
+    "file": "bed-english.glb",
+    "width": 1.909999966621399,
+    "depth": 2.1499998569488525,
+    "height": 1.1200000047683716,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.5100000286102294,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 13260,
+    "trianglesLow": 2910
+  },
+  {
+    "id": "chair-english",
+    "family": "english",
+    "file": "chair-english.glb",
+    "width": 0.5099999904632568,
+    "depth": 0.5339168608188629,
+    "height": 1.0090525150299072,
+    "anchors": {},
+    "trianglesHigh": 1456,
+    "trianglesLow": 318
+  },
+  {
+    "id": "dining-english",
+    "family": "english",
+    "file": "dining-english.glb",
+    "width": 1.4199999570846558,
+    "depth": 2.0578337907791138,
+    "height": 1.0090525150299072,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 6956,
+    "trianglesLow": 1528
+  },
+  {
+    "id": "wardrobe-english",
+    "family": "english",
+    "file": "wardrobe-english.glb",
+    "width": 1.4900000095367432,
+    "depth": 0.6277942061424255,
+    "height": 2.1750001907348633,
+    "anchors": {},
+    "trianglesHigh": 2328,
+    "trianglesLow": 511
+  },
+  {
+    "id": "console-english",
+    "family": "english",
+    "file": "console-english.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2264,
+    "trianglesLow": 562
+  },
+  {
+    "id": "pendant-english",
+    "family": "english",
+    "file": "pendant-english.glb",
+    "width": 0.6884346008300781,
+    "depth": 0.7135705649852753,
+    "height": 0.5800000371837761,
+    "anchors": {},
+    "trianglesHigh": 3460,
+    "trianglesLow": 757
+  },
+  {
+    "id": "dining-large-english",
+    "family": "english",
+    "file": "dining-large-english.glb",
+    "width": 2.5199999809265137,
+    "depth": 2.177833914756775,
+    "height": 1.0090525150299072,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 12780,
+    "trianglesLow": 2810
+  },
+  {
+    "id": "sofa-luxe",
+    "family": "luxe",
+    "file": "sofa-luxe.glb",
+    "width": 2.2200000286102295,
+    "depth": 0.8550000190734863,
+    "height": 1.090000033378601,
+    "anchors": {
+      "seat": {
+        "x": 0,
+        "y": 0.58,
+        "z": 0.05
+      }
+    },
+    "trianglesHigh": 12604,
+    "trianglesLow": 2768
+  },
+  {
+    "id": "bed-luxe",
+    "family": "luxe",
+    "file": "bed-luxe.glb",
+    "width": 1.909999966621399,
+    "depth": 2.1499998569488525,
+    "height": 1.1200000047683716,
+    "anchors": {
+      "bed": {
+        "x": 0,
+        "y": 0.5100000286102294,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 13260,
+    "trianglesLow": 2911
+  },
+  {
+    "id": "chair-luxe",
+    "family": "luxe",
+    "file": "chair-luxe.glb",
+    "width": 0.47999998927116394,
+    "depth": 0.5,
+    "height": 0.9099999666213989,
+    "anchors": {},
+    "trianglesHigh": 1512,
+    "trianglesLow": 330
+  },
+  {
+    "id": "dining-luxe",
+    "family": "luxe",
+    "file": "dining-luxe.glb",
+    "width": 1.4199999570846558,
+    "depth": 1.9900002479553223,
+    "height": 0.9099999666213989,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 7372,
+    "trianglesLow": 1618
+  },
+  {
+    "id": "wardrobe-luxe",
+    "family": "luxe",
+    "file": "wardrobe-luxe.glb",
+    "width": 1.4199999570846558,
+    "depth": 0.6027942299842834,
+    "height": 2.119999885559082,
+    "anchors": {},
+    "trianglesHigh": 636,
+    "trianglesLow": 139
+  },
+  {
+    "id": "console-luxe",
+    "family": "luxe",
+    "file": "console-luxe.glb",
+    "width": 1.059999942779541,
+    "depth": 0.39399999380111694,
+    "height": 0.7099999785423279,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.71,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 2456,
+    "trianglesLow": 538
+  },
+  {
+    "id": "pendant-luxe",
+    "family": "luxe",
+    "file": "pendant-luxe.glb",
+    "width": 0.6179414093494415,
+    "depth": 0.6180000007152557,
+    "height": 0.5064545144311374,
+    "anchors": {},
+    "trianglesHigh": 3200,
+    "trianglesLow": 701
+  },
+  {
+    "id": "dining-large-luxe",
+    "family": "luxe",
+    "file": "dining-large-luxe.glb",
+    "width": 2.5199999809265137,
+    "depth": 2.1100000143051147,
+    "height": 0.9099999666213989,
+    "anchors": {
+      "table": {
+        "x": 0,
+        "y": 0.815,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 13420,
+    "trianglesLow": 2948
+  },
+  {
+    "id": "tableware",
+    "family": "modern",
+    "file": "tableware.glb",
+    "width": 1.0870000720024109,
+    "depth": 0.7999999821186066,
+    "height": 0.6329996928106993,
+    "anchors": {},
+    "trianglesHigh": 10404,
+    "trianglesLow": 2281
+  },
+  {
+    "id": "tea-set",
+    "family": "modern",
+    "file": "tea-set.glb",
+    "width": 0.40478527545928955,
+    "depth": 0.4480000138282776,
+    "height": 0.1680000014603138,
+    "anchors": {},
+    "trianglesHigh": 2068,
+    "trianglesLow": 450
+  },
+  {
+    "id": "kitchen-life",
+    "family": "modern",
+    "file": "kitchen-life.glb",
+    "width": 1.0499999523162842,
+    "depth": 0.35500000417232513,
+    "height": 0.2656383812427521,
+    "anchors": {},
+    "trianglesHigh": 2612,
+    "trianglesLow": 570
+  },
+  {
+    "id": "desk-life",
+    "family": "modern",
+    "file": "desk-life.glb",
+    "width": 0.5250000059604645,
+    "depth": 0.2929999977350235,
+    "height": 0.15647971630096436,
+    "anchors": {},
+    "trianglesHigh": 2764,
+    "trianglesLow": 603
+  },
+  {
+    "id": "bath-life",
+    "family": "modern",
+    "file": "bath-life.glb",
+    "width": 0.5099999904632568,
+    "depth": 0.30000001192092896,
+    "height": 0.17500001192092896,
+    "anchors": {},
+    "trianglesHigh": 1576,
+    "trianglesLow": 343
+  },
+  {
+    "id": "bedside",
+    "family": "modern",
+    "file": "bedside.glb",
+    "width": 0.5099999904632568,
+    "depth": 0.44699999690055847,
+    "height": 0.5149999856948853,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.515,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 1736,
+    "trianglesLow": 377
+  },
+  {
+    "id": "bedside-life",
+    "family": "modern",
+    "file": "bedside-life.glb",
+    "width": 0.3440000116825104,
+    "depth": 0.1979999989271164,
+    "height": 0.30000001192092896,
+    "anchors": {},
+    "trianglesHigh": 1028,
+    "trianglesLow": 222
+  },
+  {
+    "id": "fridge",
+    "family": "modern",
+    "file": "fridge.glb",
+    "width": 0.6600000262260437,
+    "depth": 0.7177942395210266,
+    "height": 1.8300000429153442,
+    "anchors": {},
+    "trianglesHigh": 1200,
+    "trianglesLow": 261
+  },
+  {
+    "id": "washer",
+    "family": "modern",
+    "file": "washer.glb",
+    "width": 0.6000000238418579,
+    "depth": 0.695000022649765,
+    "height": 0.8500000238418579,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.85,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 1296,
+    "trianglesLow": 282
+  },
+  {
+    "id": "utility-shelf",
+    "family": "modern",
+    "file": "utility-shelf.glb",
+    "width": 0.8600000143051147,
+    "depth": 0.36000001430511475,
+    "height": 1.7000000476837158,
+    "anchors": {},
+    "trianglesHigh": 4636,
+    "trianglesLow": 1120
+  },
+  {
+    "id": "storage-baskets",
+    "family": "modern",
+    "file": "storage-baskets.glb",
+    "width": 0.5583639442920685,
+    "depth": 0.33256596326828003,
+    "height": 0.1899999976158142,
+    "anchors": {},
+    "trianglesHigh": 1816,
+    "trianglesLow": 670
+  },
+  {
+    "id": "wall-art",
+    "family": "modern",
+    "file": "wall-art.glb",
+    "width": 0.8500000238418579,
+    "depth": 0.050500002689659595,
+    "height": 0.6000000238418579,
+    "anchors": {},
+    "trianglesHigh": 1696,
+    "trianglesLow": 370
+  },
+  {
+    "id": "rug",
+    "family": "modern",
+    "file": "rug.glb",
+    "width": 1.0800000429153442,
+    "depth": 1.0,
+    "height": 0.00800000037997961,
+    "anchors": {},
+    "trianglesHigh": 1268,
+    "trianglesLow": 277
+  },
+  {
+    "id": "media-life",
+    "family": "modern",
+    "file": "media-life.glb",
+    "width": 0.4487852603197098,
+    "depth": 0.2880000025033951,
+    "height": 0.06400000303983688,
+    "anchors": {},
+    "trianglesHigh": 1620,
+    "trianglesLow": 352
+  },
+  {
+    "id": "mirror",
+    "family": "modern",
+    "file": "mirror.glb",
+    "width": 0.6200000047683716,
+    "depth": 0.04450000077486038,
+    "height": 1.4500000476837158,
+    "anchors": {},
+    "trianglesHigh": 376,
+    "trianglesLow": 80
+  },
+  {
+    "id": "shoe-bench",
+    "family": "modern",
+    "file": "shoe-bench.glb",
+    "width": 0.8999999761581421,
+    "depth": 0.36000001430511475,
+    "height": 0.4599999785423279,
+    "anchors": {},
+    "trianglesHigh": 2072,
+    "trianglesLow": 454
+  },
+  {
+    "id": "slippers",
+    "family": "modern",
+    "file": "slippers.glb",
+    "width": 0.2500000298023224,
+    "depth": 0.2500000298023224,
+    "height": 0.07300000265240669,
+    "anchors": {},
+    "trianglesHigh": 1760,
+    "trianglesLow": 384
+  },
+  {
+    "id": "kitchen-upgrade",
+    "family": "modern",
+    "file": "kitchen-upgrade.glb",
+    "width": 1.850000023841858,
+    "depth": 0.6839999854564667,
+    "height": 2.070000112056732,
+    "anchors": {
+      "counter": {
+        "x": 0,
+        "y": 0.8649999976158143,
+        "z": 0.01
+      }
+    },
+    "trianglesHigh": 8380,
+    "trianglesLow": 1839
+  },
+  {
+    "id": "curtain-drapery",
+    "family": "modern",
+    "file": "curtain-drapery.glb",
+    "width": 1.984000027179718,
+    "depth": 0.10399999842047691,
+    "height": 2.552000045776367,
+    "anchors": {},
+    "trianglesHigh": 2932,
+    "trianglesLow": 642
+  },
+  {
+    "id": "kitchen-large",
+    "family": "modern",
+    "file": "kitchen-large.glb",
+    "width": 3.0,
+    "depth": 0.6839999854564667,
+    "height": 2.070000112056732,
+    "anchors": {
+      "counter": {
+        "x": 0,
+        "y": 0.8649999976158143,
+        "z": 0.01
+      }
+    },
+    "trianglesHigh": 9956,
+    "trianglesLow": 2187
+  },
+  {
+    "id": "double-vanity",
+    "family": "modern",
+    "file": "double-vanity.glb",
+    "width": 1.559999942779541,
+    "depth": 0.5660000145435333,
+    "height": 1.7599999904632568,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.765,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 3552,
+    "trianglesLow": 774
+  },
+  {
+    "id": "kitchen-island",
+    "family": "modern",
+    "file": "kitchen-island.glb",
+    "width": 1.600000023841858,
+    "depth": 0.8799999952316284,
+    "height": 0.8799999356269836,
+    "anchors": {
+      "top": {
+        "x": 0,
+        "y": 0.8799999880790711,
+        "z": 0
+      }
+    },
+    "trianglesHigh": 1048,
+    "trianglesLow": 227
+  },
+  {
+    "id": "ottoman",
+    "family": "modern",
+    "file": "ottoman.glb",
+    "width": 0.550000011920929,
+    "depth": 0.4399999976158142,
+    "height": 0.4180000126361847,
+    "anchors": {},
+    "trianglesHigh": 1820,
+    "trianglesLow": 396
+  },
+  {
+    "id": "towel-rack",
+    "family": "modern",
+    "file": "towel-rack.glb",
+    "width": 0.5239999890327454,
+    "depth": 0.07539230305701494,
+    "height": 0.8300000242888927,
+    "anchors": {},
+    "trianglesHigh": 892,
+    "trianglesLow": 195
+  },
+  {
+    "id": "wetroom-shower",
+    "family": "modern",
+    "file": "wetroom-shower.glb",
+    "width": 0.7400000095367432,
+    "depth": 0.9374768137931824,
+    "height": 2.02974534034729,
+    "anchors": {},
+    "trianglesHigh": 4828,
+    "trianglesLow": 1058
+  }
+]

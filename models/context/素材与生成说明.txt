@@ -1,0 +1,1 @@
+全部外围建筑、地形、树木及HDRI由随包tools/blender-context.py在Blender 4.5.5 LTS原创生成。无第三方下载模型或天空素材。manifest.json保存真实布点、保护边界、LOD信息及SHA256。

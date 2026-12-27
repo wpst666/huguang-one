@@ -1,0 +1,68 @@
+[
+  {
+    "id": "vanity",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "vanity.glb"
+  },
+  {
+    "id": "toilet",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "toilet.glb"
+  },
+  {
+    "id": "shower",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "shower.glb"
+  },
+  {
+    "id": "bath",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "bath.glb"
+  },
+  {
+    "id": "television",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "television.glb"
+  },
+  {
+    "id": "coffee",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "coffee.glb"
+  },
+  {
+    "id": "bookshelf",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "bookshelf.glb"
+  },
+  {
+    "id": "plant",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "plant.glb"
+  },
+  {
+    "id": "lamp",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "lamp.glb"
+  },
+  {
+    "id": "bistro",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "bistro.glb"
+  },
+  {
+    "id": "desk",
+    "source": "Original Blender Python procedural modelling",
+    "license": "Project asset",
+    "file": "desk.glb"
+  }
+]
