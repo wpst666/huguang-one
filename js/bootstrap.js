@@ -41,4 +41,5 @@ const watchdog = setInterval(() => {
   if (Date.now() - started > 180000) { failed('加载超过3分钟，可能有资源下载失败或设备内存不足。请切换网络后重试。'); clearInterval(watchdog); }
 }, 1000);
 window.__loadStatus('正在下载场景程序，首次访问需要一些时间…');
-import('./main.js').catch(e => failed('场景程序下载失败：' + e.message + '。请切换网络后重试。'));
+import('./scene.bundle.js?v=20261228-3').catch(e => failed('场景程序下载失败：' + e.message + '。请切换网络后重试。'));
+

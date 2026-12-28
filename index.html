@@ -477,6 +477,9 @@
     </div>
 
     <noscript>本页面需要启用 JavaScript 与 WebGL2。</noscript>
-    <script type="module" src="./js/bootstrap.js?v=20261228-2"></script>
+    <script>document.getElementById("loadingText").textContent="正在下载启动程序（网页版 20261228-3）…";setTimeout(function(){var t=document.getElementById("loadingText");if(t && t.textContent.indexOf("正在下载启动程序")===0)t.textContent="启动程序下载未完成，请检查网络；当前版本 20261228-3。";},20000);</script>
+    <script defer src="./js/bootstrap.js?v=20261228-3" onerror="document.getElementById('loadingText').textContent='启动程序下载失败，请检查当前网络能否访问 GitHub Pages。'"></script>
   </body>
 </html>
+
+
