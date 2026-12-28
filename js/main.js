@@ -1,3 +1,4 @@
+import * as THREE from 'three';
 import { preloadSkyAssets } from './core/env.js';
 import { preloadOuterContext } from './world/outerContext.js';
 import { preloadVillaExteriorPlans } from './world/villaExteriors.js';
@@ -29,9 +30,19 @@ async function boot() {
         return;
     }
     try {
+        THREE.DefaultLoadingManager.onProgress = (url, loaded, total) => {
+            window.__loadStatus?.(`正在下载模型 ${loaded}/${total}：${url.split('/').pop()}`);
+            const bar = document.getElementById('loadingBar');
+            if (bar) bar.style.width = `${Math.min(85, 10 + 75 * loaded / Math.max(total, 1))}%`;
+        };
+        THREE.DefaultLoadingManager.onError = url => window.__loadStatus?.('资源加载失败：' + url);
+        window.__loadStatus?.('正在下载16栋别墅与社区模型…');
         await Promise.all([preloadVillaExteriorPlans(), preloadSkyAssets(), preloadOuterContext()]);
+        window.__loadStatus?.('正在建立场景与碰撞系统…');
         const app = new SandboxApp(canvas);
+        window.__loadStatus?.('正在下载公共设施模型…');
         await app.api.facilitiesReady();
+        window.__loadStatus?.('正在准备首帧画面…');
         app.start();
         window.__sandbox = app.api;
         const params = new URLSearchParams(window.location.search);
